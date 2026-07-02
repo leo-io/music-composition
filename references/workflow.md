@@ -48,19 +48,19 @@ If the user hasn't specified, *ask* — don't assume. The advice differs enormou
 
 ### Multi-genre and hybrid requests
 
-Many real-world requests cross genres: "a K-pop song with jazz harmony", "a synth-pop track with classical counterpoint in the bridge", "a film cue that sounds like A Tribe Called Quest". These aren't confused — they're specific creative briefs. The agent's job is to identify which genre is the *primary frame* (the one whose conventions the listener will hear as the "style") and which is providing a **secondary influence** (a coloring or craft layer applied within the primary frame).
+Many real-world requests cross genres: "a house track with gospel vocal harmony", "a salsa tune with jazz reharmonization in the bridge", "a soul ballad that leans disco in the chorus". These aren't confused — they're specific creative briefs. The agent's job is to identify which genre is the *primary frame* (the one whose conventions the listener will hear as the "style") and which is providing a **secondary influence** (a coloring or craft layer applied within the primary frame).
 
 Diagnostic questions for hybrid requests:
 
 | Dimension | What it usually anchors to |
 |-----------|----------------------------|
-| Form / song structure | Primary genre (a "K-pop song" stays K-pop in form even with jazz chords) |
-| Production / sonic palette | Primary genre (drums, mix, instrumentation say "this is a hip-hop track") |
-| Harmonic vocabulary | Often the secondary influence layer (jazz extensions over a pop progression, modal mixture in a rock chorus) |
-| Rhythmic feel / groove | Often primary, occasionally flavor (Latin clave inside an R&B groove is flavor; Latin clave anchoring the whole tune is primary) |
+| Form / song structure | Primary genre (a "house track" stays house in form even with gospel vocal harmony) |
+| Production / sonic palette | Primary genre (drums, mix, instrumentation say "this is a techno track") |
+| Harmonic vocabulary | Often the secondary influence layer (jazz extensions over a salsa montuno, gospel passing diminished chords in a soul ballad) |
+| Rhythmic feel / groove | Often primary, occasionally flavor (clave inside a soul groove is flavor; clave anchoring the whole tune is primary) |
 | Melodic / vocal style | Can go either way; ask if unclear |
 
-A useful frame: **the primary genre tells you what the listener will *call* the song; the secondary influence layer tells you what makes the song stand out within that category.** Stevie Wonder's "Sir Duke" is funk/soul (primary) with jazz harmonic vocabulary (secondary influence). Steely Dan tracks are pop/rock (primary, in form and length) with jazz harmony and bebop solo language (secondary influence). BTS's "Black Swan" is K-pop (primary) with cinematic / orchestral elements (secondary influence).
+A useful frame: **the primary genre tells you what the listener will *call* the song; the secondary influence layer tells you what makes the song stand out within that category.** Stevie Wonder's "Sir Duke" is funk/soul (primary) with jazz harmonic vocabulary (secondary influence). Marc Anthony's classic salsa (primary) sometimes leans on pop ballad phrasing (secondary influence). Disclosure's "Latch" is house (primary) with soul-descended vocal writing (secondary influence).
 
 When the user names two genres without specifying which is which, ask:
 
@@ -295,7 +295,6 @@ Before responding, consider:
 - Revision and feedback loops → `creative-workflows/revision-and-feedback-loops.md`
 - Web/current trend research → `research/web-music-trend-research.md`
 - Regional trend evolution → `research/regional-trend-evolution-analysis.md`
-- Minor/hybrid genres → `genres/minor-and-hybrid-genres.md`
 - Specific topic files → all other files in this skill
 - Relevant `genres/*.md` for genre-specific guidance
 - The SKILL.md root file for the skill's overall philosophy and scope

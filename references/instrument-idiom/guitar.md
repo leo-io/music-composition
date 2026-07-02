@@ -170,8 +170,7 @@ Use between vocal phrases, not over every lyric.
 
 ## Cross-references
 
-- Metal/punk/hardcore guitar → `../genres/metal-punk-hardcore.md`
-- Country guitar → `../genres/country-americana.md`
-- Brazilian guitar contexts → `../genres/brazilian-pop-and-funk.md`
+- Samba cavaquinho/guitar rhythmic function → `../genres/samba.md`
+- Salsa tres/piano montuno context → `../genres/salsa.md`
 - Voicing and texture → `../orchestration/voicing-and-texture.md`
 - Chord symbols → `../../assets/chord-symbol-conventions.md`

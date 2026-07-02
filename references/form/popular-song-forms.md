@@ -386,6 +386,6 @@ The final chorus should feel "more" than earlier choruses. Methods:
 - Song-specific writing techniques → `songwriting/hooks-and-memorability.md`, `songwriting/lyric-writing.md`, `songwriting/topline-craft.md`
 - Phrase structure within sections → `melody/phrase-structure.md`
 - Modulation techniques → `harmony/modulation.md`
-- Genre-specific form conventions → `genres/pop-rock.md`, `genres/hip-hop-rnb.md`, `genres/electronic-edm.md`, `genres/kpop-jpop.md`, etc.
+- Genre-specific form conventions → `genres/soul.md`, `genres/house-and-techno.md`, `genres/*.md`
 - Form templates for quick reference → `assets/form-templates.md`
 - Production-side form decisions → `production-aware/energy-and-dynamics.md`

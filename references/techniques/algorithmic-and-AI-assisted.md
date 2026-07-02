@@ -12,8 +12,7 @@ This file complements `constraint-based-composition.md` (the broader frame of wo
 - Working with generative music in installation / interactive contexts
 - Using AI music tools (Suno, Udio, MusicGen, Stable Audio, AIVA, Soundraw, etc.) as part of the compositional process
 - Using language models (Claude, GPT, etc.) for composition tasks (lyrics, motivic suggestion, theory analysis, structural planning)
-- Procedural game music systems (overlap with `../genres/game-music.md`)
-- Live coding (TidalCycles, SuperCollider, Sonic Pi, Max/MSP, Pure Data)
+- Live coding (TidalCycles, SuperCollider, Sonic Pi, Max/MSP, Pure Data) — often used for house/techno-adjacent generative work
 - Generative ambient / drone music
 - Discussing the creative-philosophical questions AI composition raises
 
@@ -252,8 +251,7 @@ Most successful "algorithmic" pieces aren't purely algorithmic. The composer use
 - Constraint-based composition (the broader framework algorithmic methods fit within) → `constraint-based-composition.md`
 - 20th-century techniques (where algorithmic methods entered Western art music) → `20th-century-techniques.md`
 - Theme and variation (structured transformation, ancestor of algorithmic thinking) → `theme-and-variation.md`
-- Game music (where algorithmic / procedural generation is common) → `../genres/game-music.md`
-- Media and commercial music (where AI tools are increasingly used commercially) → `../genres/media-and-commercial-music.md`
+- House/techno generative and loop-based production → `../genres/house-and-techno.md`
 - Workflow for collaborative / iterative work → `../workflow.md`
 - Critique of generated material → `../critique-and-feedback.md`
 - Pre-production decisions (when AI workflow choices fit) → `../production-aware/pre-production-decisions.md`

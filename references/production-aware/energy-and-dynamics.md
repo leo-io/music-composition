@@ -268,7 +268,7 @@ This mapping is one example; specific genres vary.
 - Density and layering → `orchestration/arrangement-density.md`
 - Mix-aware arrangement (frequency, stereo) → `arrangement-for-mix.md`
 - Pre-production decisions that set the energy ceiling (tempo, length) → `pre-production-decisions.md`
-- Genre production conventions → `genres/pop-rock.md`, `genres/hip-hop-rnb.md`, `genres/electronic-edm.md`, `genres/kpop-jpop.md`, `genres/film-tv-scoring.md`
+- Genre production conventions → `genres/house-and-techno.md`, `genres/soul.md`, `genres/*.md`
 - Form-level energy → `form/popular-song-forms.md`, `form/classical-forms.md`
 - Vocal production considerations → `songwriting/topline-craft.md`
 - Rhythm and groove (informs production feel) → `rhythm-groove/groove-and-feel.md`

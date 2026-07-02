@@ -303,15 +303,9 @@ Caveat:
 - User listening context → `user-listening-context-and-streaming-services.md`
 - Reference-track digging → `reference-track-digging.md`
 - Style/copyright guardrails → `style-reference-and-copyright.md`
-- Minor and hybrid genres → `../genres/minor-and-hybrid-genres.md`
 - Language prosody → `../fundamentals/prosody-and-language.md`
-- K-pop/J-pop → `../genres/kpop-jpop.md`
-- C-pop / Southeast Asian pop → `../genres/cpop-and-southeast-asian-pop.md`
-- Latin pop / reggaeton → `../genres/latin-pop-and-reggaeton.md`
-- Brazilian pop and funk → `../genres/brazilian-pop-and-funk.md`
-- Afrobeats / amapiano → `../genres/afrobeats-and-amapiano.md`
-- MENA pop → `../genres/mena-pop.md`
-- South Asian film-pop → `../genres/south-asian-film-pop.md`
+- Samba and salsa scene evolution → `../genres/samba.md`, `../genres/salsa.md`
+- House/techno scene evolution → `../genres/house-and-techno.md`
 
 ## Quick asset
 

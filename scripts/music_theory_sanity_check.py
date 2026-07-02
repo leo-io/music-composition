@@ -74,10 +74,13 @@ EXPECTED_FILES = [
     "references/validation/phase-b-correctness-pass.md",
     "references/validation/phase-c-smoke-test-results.md",
     "references/validation/rc1-packaging-checklist.md",
-    "references/genres/country-americana.md",
-    "references/genres/metal-punk-hardcore.md",
+    "references/genres/jazz-styles.md",
     "references/genres/gospel-and-ccm.md",
-    "references/genres/brazilian-pop-and-funk.md",
+    "references/genres/soul.md",
+    "references/genres/disco.md",
+    "references/genres/house-and-techno.md",
+    "references/genres/samba.md",
+    "references/genres/salsa.md",
     "references/instrument-idiom/overview.md",
     "references/instrument-idiom/piano-keyboards.md",
     "references/instrument-idiom/guitar.md",
@@ -90,9 +93,6 @@ EXPECTED_FILES = [
     "references/source-bibliography.md",
     "references/research/user-listening-context-and-streaming-services.md",
     "references/research/regional-trend-evolution-analysis.md",
-    "references/genres/minor-and-hybrid-genres.md",
-    "references/genres/regional-scene-starters.md",
-    "references/genres/folk-roots-and-traditions.md",
     "references/creative-workflows/musical-brainstorming.md",
     "references/creative-workflows/user-agent-collaboration.md",
     "references/creative-workflows/revision-and-feedback-loops.md",
@@ -190,8 +190,17 @@ IGNORED_EXAMPLE_REFS = {
     "references/foo/bar.md",
     "assets/foo.md",
     "../workflow.md",
-    "folk-and-world.md",
-    "pop-rock.md",
+    # v1.0 benchmark write-ups and validation audit trail cite files that
+    # existed pre-v2.0 genre-scope narrowing; kept as historical record per
+    # MAINTENANCE.md, not live links.
+    "genres/korean-traditional.md",
+    "genres/kpop-jpop.md",
+    "genres/film-tv-scoring.md",
+    "references/genres/korean-traditional.md",
+    "references/genres/film-tv-scoring.md",
+    "references/genres/mena-pop.md",
+    "references/genres/south-asian-film-pop.md",
+    "references/genres/folk-roots-and-traditions.md",
 }
 
 

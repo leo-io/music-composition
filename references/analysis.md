@@ -45,8 +45,7 @@ Listening before analyzing prevents you from imposing theoretical frameworks tha
 
 What kind of music is this?
 
-- Period (Baroque, Classical, Romantic, modern, etc. — see `genres/classical-periods.md`)
-- Genre (pop, jazz, hip-hop, etc. — see relevant `genres/*.md`)
+- Genre (jazz, gospel, soul, disco, house, techno, samba, salsa — see relevant `genres/*.md`)
 - Sub-style within the genre
 
 Style identification informs everything that follows. A "wrong note" in a Bach fugue is bad voice leading; a "wrong note" in a Coltrane solo might be deliberate altered tension.
@@ -316,7 +315,7 @@ This kind of analysis takes 10–20 minutes and reveals what makes the song spec
 - Form templates (classical and popular) → `form/classical-forms.md`, `form/popular-song-forms.md`
 - Phrase structure → `melody/phrase-structure.md`
 - Motivic development → `melody/motivic-development.md`
-- Genre / period identification → `genres/classical-periods.md`, other `genres/*.md`
+- Genre identification → `genres/*.md`
 - Jazz harmony for jazz analysis → `harmony/jazz-harmony.md`
 - Modal harmony for modal analysis → `harmony/modal-harmony.md`
 - 20th-century analytical techniques (set theory, etc.) → `techniques/20th-century-techniques.md`

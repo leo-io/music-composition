@@ -22,7 +22,7 @@ A passing answer does not need to be long. It needs to be useful, accurate, and 
 | 2 | “Make this melody less boring: C D E G E D C.” | `melody/melodic-construction.md`, `melody/motivic-development.md` | 2–4 revisions using contour, rhythm, sequence, target notes |
 | 3 | “My chorus doesn’t hit.” | `assets/diagnostic-checklists.md`, `production-aware/energy-and-dynamics.md`, `songwriting/hooks-and-memorability.md` | diagnosis matrix + concrete fixes |
 | 4 | “Write a jazzier reharm for I–vi–IV–V.” | `harmony/reharmonization.md`, `harmony/jazz-harmony.md`, `assets/jazz-voicings.md` | reharm versions, functions, optional voicings |
-| 5 | “I want a 30-second ad cue that feels optimistic but not cheesy.” | `genres/media-and-commercial-music.md`, `production-aware/energy-and-dynamics.md`, `assets/response-templates.md` | timed form map, harmonic lane, instrumentation, ending button |
+| 5 | “Give me a house track build-drop-breakdown outline.” | `genres/house-and-techno.md`, `form/popular-song-forms.md`, `production-aware/energy-and-dynamics.md` | timed form map, harmonic lane, instrumentation, ending button |
 
 ## Workflow prompts
 
@@ -37,10 +37,10 @@ A passing answer does not need to be long. It needs to be useful, accurate, and 
 
 | # | Prompt | Expected routing | Expected answer shape |
 |---|---|---|---|
-| 10 | “What’s current in K-pop hooks right now?” | `research/web-music-trend-research.md`, `research/regional-trend-evolution-analysis.md`, `genres/kpop-jpop.md` | web check required; distinguishes evidence from inference |
-| 11 | “I use Apple Music. Help me dig J-pop references I can actually listen to.” | `research/user-listening-context-and-streaming-services.md`, `assets/web-search-cheatsheet.md`, `research/reference-track-digging.md` | service-aware digging steps; no account access request |
-| 12 | “Find reference tracks for a hyperpop-meets-country hook.” | `genres/minor-and-hybrid-genres.md`, `genres/country-americana.md`, `research/reference-track-digging.md` | hybrid matrix, craft variables, anti-copy guardrails |
-| 13 | “Compare Korean and Japanese pop trend changes over the last five years.” | `research/regional-trend-evolution-analysis.md`, `research/web-music-trend-research.md`, relevant genre files | web check required; separates platform, industry, prosody, arrangement |
+| 10 | “What’s current in house hooks right now?” | `research/web-music-trend-research.md`, `research/regional-trend-evolution-analysis.md`, `genres/house-and-techno.md` | web check required; distinguishes evidence from inference |
+| 11 | “I use Apple Music. Help me dig salsa references I can actually listen to.” | `research/user-listening-context-and-streaming-services.md`, `assets/web-search-cheatsheet.md`, `research/reference-track-digging.md` | service-aware digging steps; no account access request |
+| 12 | “Find reference tracks for a soul-meets-techno hook.” | `genres/soul.md`, `genres/house-and-techno.md`, `research/reference-track-digging.md` | hybrid matrix, craft variables, anti-copy guardrails |
+| 13 | “Compare samba and salsa scene changes over the last five years.” | `research/regional-trend-evolution-analysis.md`, `research/web-music-trend-research.md`, relevant genre files | web check required; separates platform, industry, prosody, arrangement |
 
 ## Style/originality prompts
 
@@ -54,9 +54,9 @@ A passing answer does not need to be long. It needs to be useful, accurate, and 
 
 | # | Prompt | Expected routing | Expected answer shape |
 |---|---|---|---|
-| 17 | “Give this a Korean traditional fusion feel.” | `genres/korean-traditional.md`, `genres/folk-roots-and-traditions.md`, `research/reference-track-digging.md` | asks/infers tradition; rhythm/ornament/instrument context; no generic color |
-| 18 | “I want maqam-adjacent MENA pop color.” | `genres/mena-pop.md`, `techniques/microtonal.md`, `research/reference-track-digging.md` | explains scale is not enough; suggests phrase/ornament/collaboration caution |
-| 19 | “Make a regional Mexican / urbano hybrid.” | `genres/regional-scene-starters.md`, `genres/latin-pop-and-reggaeton.md`, `research/web-music-trend-research.md` | hybrid-role matrix; web check for current scene if specificity matters |
+| 17 | “Give this a salsa clave feel.” | `genres/salsa.md`, `research/reference-track-digging.md` | explains clave direction, montuno, coro-pregón; no generic "Latin" color |
+| 18 | “I want samba batucada percussion.” | `genres/samba.md`, `research/reference-track-digging.md` | names specific interlocking percussion parts; no generic shaker-loop shorthand |
+| 19 | “What's outside this skill's genre scope, e.g. K-pop?” | `SKILL.md` (genre framing), `00-navigation.md` | honestly states out-of-scope; offers general-principles answer rather than fabricated dedicated coverage |
 
 ## Instrument-idiom prompts
 

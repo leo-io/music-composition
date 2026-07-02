@@ -300,5 +300,5 @@ Some elements appear across most jazz styles:
 - Counterpoint in jazz → `counterpoint.md`
 - Groove and swing → `rhythm-groove/groove-and-feel.md`
 - Standard forms (12-bar blues, AABA) → `form/popular-song-forms.md`
-- Latin rhythms → `genres/folk-roots-and-traditions.md`
+- Latin jazz rhythms → `genres/salsa.md`, `genres/samba.md`
 - Improvisation as composition → `harmony/jazz-harmony.md`, `melody/motivic-development.md`

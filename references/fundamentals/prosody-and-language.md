@@ -215,9 +215,6 @@ This is one reason English pop lyrics tend to emphasize words like "love", "yeah
 - Topline craft (vocal melody composition for a track) → `../songwriting/topline-craft.md`
 - Melodic construction (melody-level decisions) → `../melody/melodic-construction.md`
 - Hook craft (hooks must be especially singable) → `../songwriting/hooks-and-memorability.md`
-- K-pop and J-pop conventions (where multilingual prosody is routine) → `../genres/kpop-jpop.md`
-- C-pop, Cantopop, V-pop, T-pop (tonal languages) → `../genres/cpop-and-southeast-asian-pop.md`
-- Korean traditional vocal traditions and *pansori* prosody → `../genres/korean-traditional.md`
+- Portuguese-language prosody for samba → `../genres/samba.md`
+- Spanish-language prosody for salsa → `../genres/salsa.md`
 - Vocal range and tessitura → `../melody/melodic-construction.md`, `../orchestration/instruments-ranges-character.md`
-- Anglo-American folk and ballad lyric tradition → `../genres/folk-roots-and-traditions.md`
-- Musical theatre lyric (a specialized prosody discipline) → `../genres/musical-theatre.md`

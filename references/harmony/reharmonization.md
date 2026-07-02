@@ -275,4 +275,4 @@ A song in C major might intro on a related key (the relative minor, a chromatic 
 - Voice leading constraints during reharm → `voice-leading.md`
 - Voicings that change feel without changing chords → `chord-construction.md`, `assets/jazz-voicings.md`
 - Form-level reharm (where to apply, when) → `form/popular-song-forms.md`, `form/classical-forms.md`
-- Reharm in genre context → `genres/jazz-styles.md`, `genres/film-tv-scoring.md`, `genres/kpop-jpop.md`
+- Reharm in genre context → `genres/jazz-styles.md`, `genres/gospel-and-ccm.md`, `genres/soul.md`

@@ -2,14 +2,16 @@
 
 # Music Composition Agent Skill
 
-![Version](https://img.shields.io/badge/version-1.0-blue) ![Docs License](https://img.shields.io/badge/docs-CC%20BY%204.0-green) ![Code License](https://img.shields.io/badge/code-MIT-blue) ![Compatibility](https://img.shields.io/badge/compatibility-any%20SKILL.md%20harness-orange)
+![Version](https://img.shields.io/badge/version-2.0-blue) ![Docs License](https://img.shields.io/badge/docs-CC%20BY%204.0-green) ![Code License](https://img.shields.io/badge/code-MIT-blue) ![Compatibility](https://img.shields.io/badge/compatibility-any%20SKILL.md%20harness-orange)
 
-A modular knowledge and workflow skill for an AI music-composition assistant.
+A modular knowledge and workflow skill for an AI music-composition assistant, focused on eight genres: **jazz, gospel, soul, disco, house, techno, samba, and salsa**.
 
-This repository is designed to help an agent turn vague creative requests — “make the chorus hit harder,” “give me a darker K-pop bridge,” “reharmonize this like jazz but not too dense,” “find reference tracks for my playlist” — into concrete musical decisions: chords, melody shapes, grooves, forms, arrangement moves, diagnostic feedback, and research workflows.
+This repository is designed to help an agent turn vague creative requests — "make the chorus hit harder," "give me a darker house bridge," "reharmonize this salsa tune like jazz but not too dense," "find reference tracks for my playlist" — into concrete musical decisions: chords, melody shapes, grooves, forms, arrangement moves, diagnostic feedback, and research workflows.
 
-**Current release:** `v1.0`  
-**Release date:** `2026-04-27`
+**Current release:** `v2.0`  
+**Release date:** `2026-07-02`
+
+> **v2.0 note:** this release narrows genre coverage from the prior broad ~30-genre set down to eight genres (jazz, gospel, soul, disco, house, techno, samba, salsa) for deeper, more focused coverage. See `MAINTENANCE.md` → "Genre scope" for details; the prior broad-coverage version remains available in git history.
 
 ---
 
@@ -43,7 +45,7 @@ Two benchmarks ship with v1.0:
 
 ![GLM-5.1 blind evaluation — wins per condition](./benchmarks/charts/chart_glm_winners.png)
 
-**Approach 2 (native lazy loading, Claude Opus 4.7).** With the skill installed via Claude Desktop's Skills feature, the model reads references on demand. Most striking: pansori OST advice cites *yoseong*, *toeseong*, *chuseong* with cents-and-milliseconds implementation values that exist only inside `references/genres/korean-traditional.md` — direct evidence the model used the skill's full content, not just `SKILL.md`.
+**Approach 2 (native lazy loading, Claude Opus 4.7).** With the skill installed via Claude Desktop's Skills feature, the model reads references on demand. Most striking: pansori OST advice cited *yoseong*, *toeseong*, *chuseong* with cents-and-milliseconds implementation values that existed only inside the skill's reference files — direct evidence the model used the skill's full content, not just `SKILL.md`. **Note:** this v1.0 benchmark predates the v2.0 genre-scope narrowing described above; the specific Korean-traditional file it cites (`references/genres/korean-traditional.md`) was removed when genre coverage was focused down to the current 8 genres. The result is preserved here as evidence of the lazy-loading mechanism working, not as a claim about current genre coverage.
 
 ![P8 boundary respect across both benchmarks](./benchmarks/charts/chart_p8_boundary.png)
 
@@ -61,7 +63,7 @@ Use this skill when an AI agent needs to help with:
 - song forms, transitions, and narrative structure
 - rhythm, groove, meter, and feel
 - orchestration, arrangement, voicing, and instrument idiom
-- genre-aware writing across pop, jazz, classical, game, media, regional, traditional, and hybrid styles
+- genre-aware writing across jazz, gospel, soul, disco, house, techno, samba, and salsa
 - critique and revision of a work in progress
 - teaching music concepts in a practical composition-first way
 - current music trend research and reference-track digging
@@ -135,7 +137,7 @@ The skill is built around a few practical principles:
 | `assets/` | Short cheat sheets and response templates for quick use. |
 | `references/creative-workflows/` | Brainstorming, revision, answer calibration, and user-agent collaboration. |
 | `references/research/` | Web trend research, reference-track digging, streaming-service-aware research, and style/copyright guardrails. |
-| `references/genres/` | Genre and regional starter guides. |
+| `references/genres/` | Genre guides for the 8 target genres (jazz, gospel, soul, disco, house/techno, samba, salsa). |
 | `references/instrument-idiom/` | Composition-facing playability and idiomatic writing guides. |
 | `references/validation/` | Release readiness, smoke tests, correctness passes, and packaging checklists. |
 | `scripts/music_theory_sanity_check.py` | Regression checker for links, known theory errors, risky terminology, snapshot notes, and required files. |
@@ -163,7 +165,7 @@ For example:
 | “The chorus does not hit.” | `assets/diagnostic-checklists.md`, `songwriting/hooks-and-memorability.md`, `production-aware/energy-and-dynamics.md` |
 | “Make this more playable on guitar.” | `instrument-idiom/guitar.md`, plus the relevant harmony or arrangement file |
 | “Brainstorm three directions.” | `creative-workflows/musical-brainstorming.md`, `assets/musical-brainstorming-cards.md` |
-| “Find current J-pop references.” | `research/web-music-trend-research.md`, `research/reference-track-digging.md`, `assets/web-search-cheatsheet.md` |
+| “Find current house references.” | `research/web-music-trend-research.md`, `research/reference-track-digging.md`, `assets/web-search-cheatsheet.md` |
 | “Use my playlist as a reference.” | `research/user-listening-context-and-streaming-services.md`, `assets/trend-and-reference-matrices.md` |
 
 ---
@@ -248,11 +250,10 @@ generic world flavor / ethnic color / Asian flavor / Middle Eastern flavor
 Relevant files include:
 
 ```text
-references/genres/korean-traditional.md
-references/genres/folk-roots-and-traditions.md
-references/genres/mena-pop.md
-references/genres/south-asian-film-pop.md
-references/genres/regional-scene-starters.md
+references/genres/gospel-and-ccm.md
+references/genres/soul.md
+references/genres/samba.md
+references/genres/salsa.md
 references/research/regional-trend-evolution-analysis.md
 ```
 
@@ -307,7 +308,7 @@ Recommended versioning:
 | P0/P1 correctness hotfix | `v1.0.x` hotfix |
 | New genre, workflow, or research documents | `v1.1` |
 | Larger parser/evaluation harness improvements | `v1.1` or `v1.2` |
-| Major structure change or file reorganization | `v2.0` candidate |
+| Major structure change or file reorganization (e.g. the v2.0 genre-scope narrowing) | `v2.0` candidate |
 
 ---
 

@@ -71,7 +71,7 @@ This file routes user requests to the specific reference files you need. **Read 
 | Multi-turn user-agent collaboration, project card, decision log, revision branching | `creative-workflows/user-agent-collaboration.md` + `../assets/session-brief-and-decision-log.md` |
 | Iterative revision, user feedback parsing, before/after edits | `creative-workflows/revision-and-feedback-loops.md` + `../assets/session-brief-and-decision-log.md` |
 | Answer length, controlled creative variation, loading discipline, response calibration | `creative-workflows/answer-calibration.md` + `../assets/response-templates.md` |
-| Hybrid genre requests (e.g., "K-pop with jazz harmony") | `workflow.md` (Multi-genre and hybrid requests) |
+| Hybrid genre requests (e.g., "house with jazz harmony") | `workflow.md` (Multi-genre and hybrid requests) |
 | Critique, feedback on a finished piece, evaluating user's own work | `critique-and-feedback.md` |
 | Teaching, learning paths, exercises, pedagogical mode | `teaching-composition.md` |
 | Source verification, bibliography, maintainer research sources | `source-bibliography.md` |
@@ -83,41 +83,24 @@ This file routes user requests to the specific reference files you need. **Read 
 | Manual theory audit rubric for maintainer review | `../assets/music-theory-audit-rubric.md` |
 | User listening context, subscribed streaming services, playlists, Replay/Wrapped, personal reference library | `research/user-listening-context-and-streaming-services.md` + `research/reference-track-digging.md` |
 | Regional trend evolution, market changes across time windows, region-specific trend analysis | `research/regional-trend-evolution-analysis.md` + `research/web-music-trend-research.md` |
-| Regional scene starters and local-pop idioms that lack a dedicated file | `genres/regional-scene-starters.md` + `research/regional-trend-evolution-analysis.md` |
-| Minor genres, microgenres, unstable scene tags, obscure hybrid styles | `genres/minor-and-hybrid-genres.md` + `research/web-music-trend-research.md` |
 | Quick matrices for trends, references, user listening evidence, hybrid genre merging | `../assets/trend-and-reference-matrices.md` |
 
 ## Genre routing
 
-Genre conventions affect *every* other decision. When a genre is named or implied, **always load the relevant genre file** alongside whatever topical file you're using.
+This skill's genre coverage is deliberately focused on eight genres. Genre conventions affect *every* other decision. When a genre is named or implied, **always load the relevant genre file** alongside whatever topical file you're using.
 
 | Genre frame | File |
 |-------------|------|
-| Western classical (any period) | `genres/classical-periods.md` |
 | Jazz (any sub-style) | `genres/jazz-styles.md` |
-| Pop, rock, indie, alternative | `genres/pop-rock.md` |
-| Country, Americana, roots, modern country-pop | `genres/country-americana.md` |
-| Metal, punk, hardcore, metalcore, heavy guitar music | `genres/metal-punk-hardcore.md` |
-| Hip-hop, R&B, neo-soul, trap, drill | `genres/hip-hop-rnb.md` |
-| House, techno, DnB, dubstep, ambient, IDM, EDM | `genres/electronic-edm.md` |
-| Film, TV, score for linear narrative | `genres/film-tv-scoring.md` |
-| Game music, interactive scoring, adaptive systems | `genres/game-music.md` |
-| Advertising, podcasts, branded content, trailer music, library music, corporate video | `genres/media-and-commercial-music.md` |
-| K-pop, J-pop | `genres/kpop-jpop.md` |
-| C-pop / Mandopop, Cantopop, T-pop, V-pop, OPM, Indo-pop | `genres/cpop-and-southeast-asian-pop.md` |
-| Latin pop, reggaeton, urbano, bachata-pop, Latin trap | `genres/latin-pop-and-reggaeton.md` |
-| Brazilian pop, MPB, samba-pop, funk carioca, baile funk | `genres/brazilian-pop-and-funk.md` |
-| Afrobeats, Afropop, amapiano, popiano | `genres/afrobeats-and-amapiano.md` |
-| South Asian film-pop, Bollywood, Punjabi pop, raga-derived pop | `genres/south-asian-film-pop.md` |
-| MENA pop, Arabic/Turkish/Persian pop, maqam-adjacent fusion | `genres/mena-pop.md` |
-| Korean traditional music (*gugak*), K-trad fusion, *pansori*, *sanjo* | `genres/korean-traditional.md` |
 | Gospel, contemporary gospel, CCM, worship, roots gospel | `genres/gospel-and-ccm.md` |
-| Folk, roots, and tradition-specific writing | `genres/folk-roots-and-traditions.md` |
-| Regional Mexican, sertanejo/pagode/arrocha, raï, Turkish arabesk-pop, Punjabi pop, gqom, other local scene starters | `genres/regional-scene-starters.md` |
-| Minor, microgenre, online-scene, obscure, or hybrid genre labels | `genres/minor-and-hybrid-genres.md` |
-| Musical theatre, Broadway, West End | `genres/musical-theatre.md` |
+| Soul, Motown, Southern soul, deep soul, neo-soul | `genres/soul.md` |
+| Disco | `genres/disco.md` |
+| House (Chicago, deep, acid, garage, tech house) | `genres/house-and-techno.md` |
+| Techno (Detroit, Berlin, minimal, industrial) | `genres/house-and-techno.md` |
+| Samba (samba de gafieira, samba-canção, samba-enredo, partido alto, pagode) | `genres/samba.md` |
+| Salsa (salsa dura, salsa romántica, son montuno) | `genres/salsa.md` |
 
-If the genre is ambiguous and matters for the answer, ask the user. Don't default silently to one — you'll give wrong-feeling advice.
+If the genre is ambiguous and matters for the answer, ask the user. If the user asks about a genre outside this list, say so honestly and work from general principles rather than fabricating dedicated coverage — don't default silently to one of the eight, you'll give wrong-feeling advice.
 
 ## Vague creative problem → diagnostic
 
@@ -138,7 +121,7 @@ When the user describes a feeling, problem, or fuzzy goal, translate it into a t
 | "I'm blocked / can't start" | Process problem, not technical | `workflow.md`, `creative-workflows/musical-brainstorming.md`, `../assets/musical-brainstorming-cards.md` |
 | "What key/tempo/length should I pick?" | Pre-production decision | `production-aware/pre-production-decisions.md` |
 | "I want it to feel like [reference track]" | Reference-driven composition | `research/reference-track-digging.md`, `production-aware/pre-production-decisions.md`, relevant genre file |
-| "I want X genre with Y influence" (e.g., "K-pop with jazz harmony") | Hybrid genre request | `workflow.md` (Multi-genre and hybrid requests), relevant genre files |
+| "I want X genre with Y influence" (e.g., "house with jazz harmony") | Hybrid genre request | `workflow.md` (Multi-genre and hybrid requests), relevant genre files |
 | "What do you think of this?" / "Is this good?" | Critique request | `critique-and-feedback.md` |
 | "How do I learn [X]?" / "Teach me [Y]" | Pedagogical request, not problem-solving | `teaching-composition.md` |
 | "The lyric doesn't fit / sounds awkward" (especially in non-English) | Prosody mismatch | `fundamentals/prosody-and-language.md` |
@@ -193,7 +176,7 @@ Reach for `assets/` when you need to *grab a value or template*, not understand 
 | All seven diatonic modes at a glance, with formulas and characteristic notes | `assets/modes-cheatsheet.md` |
 | Interval qualities, scale formulas (major, minor variants, pentatonic, blues, folk-derived, non-diatonic) | `assets/intervals-and-scale-formulas.md` |
 | Common jazz/pop voicings (rootless, drop 2/3, shell, quartal, etc.) | `assets/jazz-voicings.md` |
-| Skeletal templates for forms (sonata, AABA, K-pop verse-pre-chorus-chorus, etc.) | `assets/form-templates.md` |
+| Skeletal templates for forms (sonata, AABA, house/techno build-drop, soul ballad, etc.) | `assets/form-templates.md` |
 | Chord symbol notation across systems (Real Book, pop, RN, Nashville); ambiguous symbol disambiguation | `assets/chord-symbol-conventions.md` |
 | Operational chord-symbol parsing, ambiguous user notation, add/sus/omit rules | `assets/chord-symbol-ambiguity-and-parsing.md` |
 | Scale-degree spelling, Roman numerals, secondary dominants, modal and altered-tension spelling | `assets/scale-degree-spelling-cheatsheet.md` |
@@ -228,15 +211,12 @@ Heavily cross-linked clusters:
 - **Form cluster**: `classical-forms` ↔ `popular-song-forms` ↔ `narrative-and-transitions` ↔ `production-aware/energy-and-dynamics`.
 - **Texture cluster**: `voicing-and-texture` ↔ `arrangement-density` ↔ `production-aware/arrangement-for-mix`.
 - **Instrument idiom cluster**: `instrument-idiom/overview` ↔ `piano-keyboards` ↔ `guitar` ↔ `bass` ↔ `drums-percussion` ↔ `strings` ↔ `winds` ↔ `brass` ↔ `vocals` ↔ `orchestration/instruments-ranges-character`.
-- **Asian pop cluster**: `kpop-jpop` ↔ `cpop-and-southeast-asian-pop` ↔ `korean-traditional`. Often loaded together for cross-Asian projects.
 - **Lyric / language cluster**: `songwriting/lyric-writing` ↔ `songwriting/topline-craft` ↔ `fundamentals/prosody-and-language`.
 - **Meta-mode cluster** (the agent's own mode): `workflow` ↔ `critique-and-feedback` ↔ `teaching-composition` ↔ `analysis`. Different modes of helping; the agent should know which it's in.
 - **Creative collaboration cluster**: `creative-workflows/musical-brainstorming` ↔ `creative-workflows/user-agent-collaboration` ↔ `creative-workflows/revision-and-feedback-loops` ↔ `creative-workflows/answer-calibration` ↔ `assets/musical-brainstorming-cards` ↔ `assets/session-brief-and-decision-log` ↔ `assets/response-templates` ↔ `assets/diagnostic-checklists`. Use when the user wants interactive ideation or iterative revision, not just theory. Use answer calibration when the answer shape is right but length, loading, or creative variation needs tighter control.
-- **Media scoring cluster**: `film-tv-scoring` ↔ `game-music` ↔ `media-and-commercial-music`. Linear vs. interactive vs. short-form / functional — three flavors of "music for picture / message".
-- **Roots / heavy / sacred / Brazilian genre cluster**: `country-americana` ↔ `gospel-and-ccm` ↔ `pop-rock` ↔ `metal-punk-hardcore` ↔ `brazilian-pop-and-funk` ↔ relevant `instrument-idiom/` files. Use for band-based idiom and culturally specific popular styles.
+- **Gospel-descended genre cluster**: `genres/gospel-and-ccm` ↔ `genres/soul` ↔ `genres/disco` ↔ `genres/house-and-techno` ↔ relevant `instrument-idiom/` files. Gospel's call-and-response and vocal vocabulary runs through soul into disco and house — use together when tracing that lineage.
+- **Afro-Latin percussion cluster**: `genres/samba` ↔ `genres/salsa` ↔ `fundamentals/prosody-and-language` ↔ `rhythm-groove/groove-and-feel.md`. Related but distinct clave/interlocking-percussion traditions; don't conflate them.
 - **Currentness / reference research cluster**: `assets/web-search-cheatsheet` ↔ `research/web-music-trend-research` ↔ `research/user-listening-context-and-streaming-services` ↔ `research/reference-track-digging` ↔ `research/style-reference-and-copyright` ↔ `research/regional-trend-evolution-analysis` ↔ `production-aware/pre-production-decisions` ↔ relevant genre files. Use when current scenes, charts, user streaming-service evidence, living artists, copyright-safe style requests, or reference tracks matter.
-- **Microgenre / hybrid genre cluster**: `genres/minor-and-hybrid-genres` ↔ `genres/regional-scene-starters` ↔ `research/web-music-trend-research` ↔ `research/regional-trend-evolution-analysis` ↔ `research/reference-track-digging` ↔ relevant major genre files. Use when the genre label is small, unstable, platform-born, local, or deliberately hybrid.
-- **Folk / roots / tradition-specific cluster**: `genres/folk-roots-and-traditions` ↔ `genres/regional-scene-starters` ↔ `techniques/microtonal` ↔ `fundamentals/prosody-and-language` ↔ relevant regional genre files. Use when the user asks for folk/traditional influence or uses broad labels that need specificity.
 - **Agent output cluster**: `assets/response-templates` ↔ `assets/diagnostic-checklists` ↔ `critique-and-feedback` ↔ `workflow` ↔ `creative-workflows/revision-and-feedback-loops`. Use when the user needs a structured answer, not more theory.
 - **Release validation cluster**: `validation/first-release-readiness` ↔ `validation/phase-b-correctness-pass` ↔ `validation/prompt-smoke-tests` ↔ `validation/phase-c-smoke-test-results` ↔ `validation/rc1-packaging-checklist` ↔ `assets/music-theory-audit-rubric` ↔ `scripts/music_theory_sanity_check.py` ↔ `RELEASE-ROADMAP.md` ↔ `VALIDATION-v1.0.md` ↔ `KNOWN-LIMITATIONS.md`. Use for maintainer QA and first-release planning.
 - **Exploration / system techniques cluster**: `techniques/algorithmic-and-AI-assisted` ↔ `techniques/microtonal` ↔ `techniques/constraint-based-composition` ↔ `techniques/20th-century-techniques`. For composers reaching beyond the standard 12-TET / functional-harmony / through-composed default.

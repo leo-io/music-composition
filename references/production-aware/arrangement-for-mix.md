@@ -267,5 +267,5 @@ If the user is composing with the eventual mix in mind:
 - Instrument ranges (informs frequency planning) → `orchestration/instruments-ranges-character.md`
 - Energy and dynamics across sections → `energy-and-dynamics.md`
 - Pre-production decisions (key, tempo, length — set before arrangement) → `pre-production-decisions.md`
-- Genre-specific production conventions → various `genres/*.md` files (especially pop-rock, hip-hop-rnb, electronic-edm, kpop-jpop)
+- Genre-specific production conventions → various `genres/*.md` files (especially soul, disco, house-and-techno)
 - Form and arrangement (how density changes across sections) → `form/popular-song-forms.md`, `form/narrative-and-transitions.md`

@@ -2,14 +2,16 @@
 
 # Music Composition Agent Skill
 
-![Version](https://img.shields.io/badge/version-1.0-blue) ![Docs License](https://img.shields.io/badge/docs-CC%20BY%204.0-green) ![Code License](https://img.shields.io/badge/code-MIT-blue) ![Compatibility](https://img.shields.io/badge/compatibility-any%20SKILL.md%20harness-orange)
+![Version](https://img.shields.io/badge/version-2.0-blue) ![Docs License](https://img.shields.io/badge/docs-CC%20BY%204.0-green) ![Code License](https://img.shields.io/badge/code-MIT-blue) ![Compatibility](https://img.shields.io/badge/compatibility-any%20SKILL.md%20harness-orange)
 
-AI 작곡 어시스턴트를 위한 모듈식 지식 / 워크플로 스킬.
+AI 작곡 어시스턴트를 위한 모듈식 지식 / 워크플로 스킬. **재즈, 가스펠, 소울, 디스코, 하우스, 테크노, 삼바, 살사** 8개 장르에 집중한다.
 
-이 저장소는 에이전트가 모호한 창작 요청 — "후렴이 더 강하게 꽂혔으면 좋겠어", "K-pop 브릿지를 좀 더 어둡게", "재즈처럼 리하모니제이션하되 너무 빽빽하지 않게", "내 플레이리스트 기준으로 레퍼런스 트랙 찾아줘" — 를 구체적인 음악적 결정으로 번역하도록 돕는다: 화성, 멜로디 형태, 그루브, 형식, 편곡 무브, 진단 피드백, 리서치 워크플로 등.
+이 저장소는 에이전트가 모호한 창작 요청 — "후렴이 더 강하게 꽂혔으면 좋겠어", "하우스 브릿지를 좀 더 어둡게", "이 살사 곡을 재즈처럼 리하모니제이션하되 너무 빽빽하지 않게", "내 플레이리스트 기준으로 레퍼런스 트랙 찾아줘" — 를 구체적인 음악적 결정으로 번역하도록 돕는다: 화성, 멜로디 형태, 그루브, 형식, 편곡 무브, 진단 피드백, 리서치 워크플로 등.
 
-**현재 릴리스:** `v1.0`
-**릴리스 날짜:** `2026-04-27`
+**현재 릴리스:** `v2.0`
+**릴리스 날짜:** `2026-07-02`
+
+> **v2.0 참고:** 이번 릴리스는 기존의 넓은 ~30개 장르 커버리지를 8개 장르(재즈, 가스펠, 소울, 디스코, 하우스, 테크노, 삼바, 살사)로 좁혀 더 깊이 있는 콘텐츠를 제공한다. 자세한 내용은 `MAINTENANCE.md`의 "Genre scope" 섹션 참고. 이전의 넓은 커버리지 버전은 git 히스토리에서 확인할 수 있다.
 
 ---
 
@@ -43,7 +45,7 @@ v1.0과 함께 두 가지 벤치마크가 들어가 있다:
 
 ![GLM-5.1 블라인드 평가 — 조건별 승수](./benchmarks/charts/chart_glm_winners.png)
 
-**Approach 2 (네이티브 lazy loading, Claude Opus 4.7).** Claude Desktop의 Skills 기능으로 스킬을 설치한 조건. 모델이 참조 파일을 필요 시 읽음. 가장 인상적인 부분 — 판소리 OST 조언에서 요성·퇴성·추성을 cents·ms 단위 구현값과 함께 인용. 이 값들은 `SKILL.md`나 `00-navigation.md`엔 없고 `references/genres/korean-traditional.md`에만 있는 정보라, 모델이 스킬 전체 콘텐츠를 *실제로* 활용했다는 직접 증거다.
+**Approach 2 (네이티브 lazy loading, Claude Opus 4.7).** Claude Desktop의 Skills 기능으로 스킬을 설치한 조건. 모델이 참조 파일을 필요 시 읽음. 가장 인상적인 부분 — 판소리 OST 조언에서 요성·퇴성·추성을 cents·ms 단위 구현값과 함께 인용. 이 값들은 `SKILL.md`나 `00-navigation.md`엔 없고 스킬의 참조 파일에만 있는 정보라, 모델이 스킬 전체 콘텐츠를 *실제로* 활용했다는 직접 증거다. **참고:** 이 v1.0 벤치마크는 위에 설명된 v2.0 장르 범위 축소 이전에 수행되었으며, 여기서 인용된 한국 전통음악 파일(`references/genres/korean-traditional.md`)은 8개 장르로 범위를 좁히면서 제거되었다. 이 결과는 lazy-loading 메커니즘이 작동한다는 증거로 남겨둔 것이며, 현재 장르 커버리지에 대한 주장은 아니다.
 
 ![두 벤치마크에서의 P8 boundary respect](./benchmarks/charts/chart_p8_boundary.png)
 
@@ -61,7 +63,7 @@ AI 에이전트가 다음과 같은 작업을 도와야 할 때 사용한다:
 - 곡 형식, 전환, 서사 구조
 - 리듬, 그루브, 박자, 필
 - 오케스트레이션, 편곡, 보이싱, 악기 이디엄
-- 팝 / 재즈 / 클래식 / 게임 / 미디어 / 지역 / 전통 / 하이브리드 스타일 전반의 장르 의식 작업
+- 재즈, 가스펠, 소울, 디스코, 하우스, 테크노, 삼바, 살사 전반의 장르 의식 작업
 - 작업 중인 곡에 대한 비평과 수정
 - 작곡 우선 관점의 음악 이론 교육
 - 최신 음악 트렌드 리서치와 레퍼런스 트랙 디깅
@@ -135,7 +137,7 @@ AI 에이전트가 다음과 같은 작업을 도와야 할 때 사용한다:
 | `assets/` | 즉시 사용 가능한 짧은 치트시트와 응답 템플릿. |
 | `references/creative-workflows/` | 브레인스토밍, 수정, 답변 캘리브레이션, 사용자–에이전트 협업. |
 | `references/research/` | 웹 트렌드 리서치, 레퍼런스 트랙 디깅, 스트리밍 서비스 인지 리서치, 스타일/저작권 가드레일. |
-| `references/genres/` | 장르 / 지역별 스타터 가이드. |
+| `references/genres/` | 8개 대상 장르(재즈, 가스펠, 소울, 디스코, 하우스/테크노, 삼바, 살사) 가이드. |
 | `references/instrument-idiom/` | 작곡 관점에서의 연주 가능성과 이디엄 가이드. |
 | `references/validation/` | 릴리스 준비도, 스모크 테스트, 정합성 패스, 패키징 체크리스트. |
 | `scripts/music_theory_sanity_check.py` | 링크, 알려진 이론 오류, 위험 용어, 스냅샷 노트, 필수 파일에 대한 회귀 검사기. |
@@ -163,7 +165,7 @@ AI 에이전트가 다음과 같은 작업을 도와야 할 때 사용한다:
 | "후렴이 안 꽂혀." | `assets/diagnostic-checklists.md`, `songwriting/hooks-and-memorability.md`, `production-aware/energy-and-dynamics.md` |
 | "이 부분 기타로 더 치기 쉽게 해 줘." | `instrument-idiom/guitar.md` + 관련 화성 / 편곡 파일 |
 | "방향성 세 가지 브레인스토밍해 줘." | `creative-workflows/musical-brainstorming.md`, `assets/musical-brainstorming-cards.md` |
-| "최근 J-pop 레퍼런스 찾아 줘." | `research/web-music-trend-research.md`, `research/reference-track-digging.md`, `assets/web-search-cheatsheet.md` |
+| "최근 하우스 레퍼런스 찾아 줘." | `research/web-music-trend-research.md`, `research/reference-track-digging.md`, `assets/web-search-cheatsheet.md` |
 | "내 플레이리스트를 레퍼런스로 써 줘." | `research/user-listening-context-and-streaming-services.md`, `assets/trend-and-reference-matrices.md` |
 
 ---
@@ -248,11 +250,10 @@ KNOWN-LIMITATIONS.md
 관련 파일:
 
 ```text
-references/genres/korean-traditional.md
-references/genres/folk-roots-and-traditions.md
-references/genres/mena-pop.md
-references/genres/south-asian-film-pop.md
-references/genres/regional-scene-starters.md
+references/genres/gospel-and-ccm.md
+references/genres/soul.md
+references/genres/samba.md
+references/genres/salsa.md
 references/research/regional-trend-evolution-analysis.md
 ```
 

@@ -268,5 +268,4 @@ Not every project needs all of these settled before starting — but the agent s
 - User listening context and streaming-service research → `../research/user-listening-context-and-streaming-services.md`
 - Regional trend-evolution analysis → `../research/regional-trend-evolution-analysis.md`
 - Reference-track matrix and anti-copy workflow → `../research/reference-track-digging.md`
-- Game music length / loop / interactivity decisions → `../genres/game-music.md`
-- Short-form / commercial duration decisions (15s, 30s, 60s formats) → `../genres/media-and-commercial-music.md`
+- House/techno club vs. radio-edit duration decisions → `../genres/house-and-techno.md`

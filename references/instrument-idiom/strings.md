@@ -149,5 +149,5 @@ Do not overfill the vocal.
 - Voicing and texture → `../orchestration/voicing-and-texture.md`
 - Arrangement density → `../orchestration/arrangement-density.md`
 - Notation and articulation → `../fundamentals/notation-and-conventions.md`
-- Film/TV scoring → `../genres/film-tv-scoring.md`
-- Country/Americana fiddle contexts → `../genres/country-americana.md`
+- Disco string sweetening → `../genres/disco.md`
+- Soul string sweetening → `../genres/soul.md`

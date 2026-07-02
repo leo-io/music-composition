@@ -272,5 +272,5 @@ A song at 140 BPM can be felt as 140 (full-time, dance-energetic) or 70 (half-ti
 - Rhythmic devices (syncopation, hemiola, displacement) → `rhythmic-devices.md`
 - Odd meters and polyrhythm → `odd-meters-polyrhythm.md`
 - Phrase rhythm interaction with groove → `melody/phrase-structure.md`
-- Genre-specific groove conventions → `genres/*.md` (especially hip-hop-rnb, pop-rock, electronic-edm, jazz-styles)
+- Genre-specific groove conventions → `genres/*.md` (especially soul, house-and-techno, samba, salsa, jazz-styles)
 - Production-side groove → `production-aware/energy-and-dynamics.md`, `production-aware/arrangement-for-mix.md`

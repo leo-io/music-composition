@@ -186,9 +186,9 @@ B. Immediate hook: chorus tag intro → verse → pre → chorus → post-chorus
 C. Spiral: 4-bar loop, each repeat adds one destabilizing element
 ```
 
-Use when the user wants a whole piece, cue, game loop, musical theatre song, or section plan.
+Use when the user wants a whole piece, track, or section plan.
 
-Cross-references: `../form/popular-song-forms.md`, `../form/narrative-and-transitions.md`, `../genres/game-music.md`, `../genres/musical-theatre.md`.
+Cross-references: `../form/popular-song-forms.md`, `../form/narrative-and-transitions.md`.
 
 ### 6. Constraint-first
 

@@ -288,6 +288,5 @@ Classical forms haven't disappeared:
 - 20th-century formal innovations → `techniques/20th-century-techniques.md`
 - Popular song forms (a different formal world) → `popular-song-forms.md`
 - Narrative arcs across forms → `narrative-and-transitions.md`
-- Classical period conventions → `genres/classical-periods.md`
 - Form analysis → `analysis.md`
 - Form templates for quick reference → `assets/form-templates.md`

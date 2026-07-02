@@ -191,7 +191,6 @@ That depends on jurisdiction, platform rules, the amount of human authorship, an
 - Reference digging → `reference-track-digging.md`
 - User listening context → `user-listening-context-and-streaming-services.md`
 - Regional trend evolution → `regional-trend-evolution-analysis.md`
-- Minor and hybrid genres → `../genres/minor-and-hybrid-genres.md`
 - Current web research → `web-music-trend-research.md`
 - AI-assisted composition → `../techniques/algorithmic-and-AI-assisted.md`
 - Pre-production reference decisions → `../production-aware/pre-production-decisions.md`

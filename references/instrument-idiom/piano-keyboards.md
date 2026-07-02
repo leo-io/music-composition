@@ -131,6 +131,6 @@ Leave space for vocal.
 
 - Chord voicings → `../harmony/voice-leading.md`, `../harmony/jazz-harmony.md`
 - Gospel and CCM → `../genres/gospel-and-ccm.md`
-- Country and Americana → `../genres/country-americana.md`
+- Salsa montuno piano → `../genres/salsa.md`
 - Arrangement density → `../orchestration/arrangement-density.md`
 - Production-aware frequency spacing → `../production-aware/arrangement-for-mix.md`

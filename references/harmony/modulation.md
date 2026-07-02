@@ -209,6 +209,5 @@ Modulating away is half the work; coming back is the other half. Options:
 - Voice-leading at the modulation point → `voice-leading.md`
 - Sonata-form modulation → `form/classical-forms.md`
 - Pop-form modulation patterns → `form/popular-song-forms.md`
-- K-pop modulation conventions → `genres/kpop-jpop.md`
+- Gospel/worship modulation and lift conventions → `genres/gospel-and-ccm.md`
 - Jazz key-change techniques → `jazz-harmony.md`
-- Film-score modulation usage → `genres/film-tv-scoring.md`

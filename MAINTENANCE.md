@@ -164,17 +164,11 @@ Genre files are special because every other file potentially refers to them.
 2. **Update `references/00-navigation.md`** — add to the "Genre routing" table.
 3. **Update `SKILL.md`** — add to the genre list in the "Genre framing — always required" section.
 4. **Update `MAINTENANCE.md`** (this file) if the genre is a major addition that affects skill philosophy or scope.
-5. Don't update every other file's Cross-references — genre files are referenced from a long tail of places. Only update the most directly relevant ones (e.g., a new "Latin pop" file should be linked from `references/genres/pop-rock.md` and `references/genres/folk-roots-and-traditions.md`).
+5. Don't update every other file's Cross-references — genre files are referenced from a long tail of places. Only update the most directly relevant ones (e.g., a new gospel-adjacent file should be linked from `references/genres/gospel-and-ccm.md` and `references/genres/soul.md`).
 
 ### Adding a microgenre, minor genre, or hybrid-scene file
 
-If the topic is not large or stable enough for a dedicated major genre file, add coverage to `references/genres/minor-and-hybrid-genres.md` instead of creating many tiny files.
-
-1. Add the tag or scene as a craft-variable note, not a definitive history.
-2. Include a caution when the label is platform-born, local, or unstable.
-3. Link to the relevant major genre files and research workflows.
-4. If the topic grows large enough, split it into a dedicated `references/genres/<name>.md` file later.
-5. Run `scripts/music_theory_sanity_check.py`.
+This skill no longer carries a catch-all "minor-and-hybrid-genres" file (removed in the v2.0 focused-genre trim — see "Genre scope" above). If a microgenre or hybrid-scene topic comes up within the 8 target genres, add it as a sub-section of the relevant genre file instead. If it's outside the 8 target genres, treat it as an out-of-scope request per the current genre framing in `SKILL.md`, unless the maintainer decides to widen scope again.
 
 
 ### Adding a creative workflow file
@@ -288,26 +282,37 @@ A few things the maintainer cares about that the agent doesn't:
 - **Git history.** The agent treats the current state of the files as truth.
 - **Planning notes / TODOs.** If a topic is incomplete, mark it inline in the relevant file (`# TODO: expand the Locrian section`) rather than tracking it in a separate planning doc — the agent sees the inline TODO and can flag the gap honestly to the user.
 
+## Genre scope (v2.0 focused fork)
+
+As of the v2.0 restructuring, this skill's genre coverage is deliberately narrowed to eight genres: **jazz, gospel, soul, disco, house, techno, samba, salsa**. The prior version covered ~30 genres broadly; that breadth was traded for depth on this focused set. The eight genre files:
+
+- `references/genres/jazz-styles.md`
+- `references/genres/gospel-and-ccm.md`
+- `references/genres/soul.md`
+- `references/genres/disco.md`
+- `references/genres/house-and-techno.md` (covers both house and techno)
+- `references/genres/samba.md`
+- `references/genres/salsa.md`
+
+If the skill's scope is broadened again later, follow "Adding a new genre file" above for each addition, and update `00-navigation.md`'s genre routing table and `SKILL.md`'s genre framing list together — they must stay in sync with the file set.
+
 ## Future expansion
 
-All originally-planned topics have been implemented (see "Already implemented" below). Future expansion is now driven by emerging needs rather than backlog. Likely future candidates if they come up:
+Future expansion is driven by emerging needs. Likely candidates if they come up, within or beyond the current 8-genre scope:
 
 - **Sound design and synthesis fundamentals** → would be a new file in `production-aware/` or a top-level folder, depending on scope
 - **DAW-specific workflow guides** → these intentionally aren't in this skill's scope (the skill is composition-focused, not production-tool-focused), but specific workflow notes for working with composers could go in `workflow.md`
-- **Deeper regional pop / tradition-specific music practices** → current starter files cover Latin pop/reggaeton, Afrobeats/amapiano, MENA pop, South Asian film-pop, country/Americana, metal/punk/hardcore, gospel/CCM, Brazilian pop/funk, regional-scene starters, folk/roots/tradition-specific writing, and a general microgenre/hybrid handling file. Future work should go deeper by region/subgenre when a topic becomes stable and large enough (e.g., regional Mexican, sertanejo/pagode/arrocha, raï, Turkish arabesk-pop, Punjabi-specific pop, South African gqom, etc.)
+- **Deeper coverage within the 8 target genres** → e.g., splitting `references/genres/house-and-techno.md` into two files if either grows past ~600 lines, or adding sub-genre-specific depth (Chicago house history, Detroit techno lineage, salsa dura vs. romántica arrangement detail) as a topic matures
 - **Music for accessibility / therapeutic contexts** → music therapy, music for sensory processing, sleep / wellness music, etc.
 - **Live performance composition** → composing with live performance constraints (bands, ensembles, soloists) where the score is also a performance plan
-- **Sacred music traditions in depth** → Western liturgical, Jewish liturgical, Islamic *qira'at* and *naat*, Buddhist chant, Hindu *kirtan* — currently scattered across folk-and-world, classical-periods, and choral-writing
-- **Scoring for dance / ballet / contemporary movement** → distinct from concert music or theatre music; specific structural and rhythmic constraints
+- **Restoring broader genre coverage** → if the skill's scope widens again, the prior broad-coverage version (pre-v2.0) is available in git history as a reference for what was previously covered (classical, pop/rock, hip-hop/R&B, EDM sub-genres beyond house/techno, K-pop/J-pop, C-pop, Latin pop/reggaeton, Brazilian pop/funk beyond samba, Afrobeats/amapiano, South Asian film-pop, MENA pop, Korean traditional, country/Americana, metal/punk/hardcore, folk/roots, regional scene starters, minor/hybrid genres, musical theatre, film/TV scoring, game music, media/commercial music)
 
 When adding any of these, follow the procedures above and update `00-navigation.md`, `SKILL.md`, and any directly-related cross-references.
 
-### Already implemented (formerly planned)
+### Already implemented
 
-The skill's originally-planned topics, now implemented:
+Non-genre infrastructure implemented and stable:
 
-- **Korean traditional / fusion** → `references/genres/korean-traditional.md` ✓
-- **Additional Asian pop traditions** → `references/genres/cpop-and-southeast-asian-pop.md` (C-pop, Cantopop, T-pop, V-pop, OPM, Indo-pop) ✓
 - **Prosody across languages** → `references/fundamentals/prosody-and-language.md` ✓
 - **Feedback / critique workflow** → `references/critique-and-feedback.md` (single-file approach; can split into a folder if it grows) ✓
 - **Pedagogy / teaching composition** → `references/teaching-composition.md` (single-file approach) ✓
@@ -316,19 +321,10 @@ The skill's originally-planned topics, now implemented:
 - **Response templates** → `assets/response-templates.md` ✓
 - **Diagnostic checklists** → `assets/diagnostic-checklists.md` ✓
 - **Style/reference/copyright guardrails** → `references/research/style-reference-and-copyright.md` ✓
-- **Latin pop / reggaeton starter** → `references/genres/latin-pop-and-reggaeton.md` ✓
-- **Afrobeats / amapiano starter** → `references/genres/afrobeats-and-amapiano.md` ✓
-- **South Asian film-pop starter** → `references/genres/south-asian-film-pop.md` ✓
-- **MENA pop / maqam-adjacent starter** → `references/genres/mena-pop.md` ✓
-- **Country / Americana / roots starter** → `references/genres/country-americana.md` ✓
-- **Metal / punk / hardcore starter** → `references/genres/metal-punk-hardcore.md` ✓
-- **Gospel / CCM / worship starter** → `references/genres/gospel-and-ccm.md` ✓
-- **Brazilian pop / MPB / samba-pop / funk carioca starter** → `references/genres/brazilian-pop-and-funk.md` ✓
 - **Instrument-specific idiom cluster** → `references/instrument-idiom/overview.md` plus piano, guitar, bass, drums/percussion, strings, winds, brass, and vocals ✓
 - **Source bibliography and verification guide** → `references/source-bibliography.md` ✓
 - **User streaming-service listening context workflow** → `references/research/user-listening-context-and-streaming-services.md` ✓
 - **Regional trend-evolution analysis workflow** → `references/research/regional-trend-evolution-analysis.md` ✓
-- **Minor / microgenre / hybrid genre handling** → `references/genres/minor-and-hybrid-genres.md` ✓
 - **Musical brainstorming workflow** → `references/creative-workflows/musical-brainstorming.md` ✓
 - **User-agent collaboration workflow** → `references/creative-workflows/user-agent-collaboration.md` ✓
 - **Revision and feedback loop workflow** → `references/creative-workflows/revision-and-feedback-loops.md` ✓
@@ -339,11 +335,7 @@ The skill's originally-planned topics, now implemented:
 - **Chord-symbol ambiguity and parsing asset** → `assets/chord-symbol-ambiguity-and-parsing.md` ✓
 - **Scale-degree spelling cheatsheet** → `assets/scale-degree-spelling-cheatsheet.md` ✓
 - **Music-theory audit rubric** → `assets/music-theory-audit-rubric.md` ✓
-- **Regional scene starter map** → `references/genres/regional-scene-starters.md` ✓
-- **Folk/roots/tradition-specific guide** → `references/genres/folk-roots-and-traditions.md` ✓
 - **Trend and reference matrices** → `assets/trend-and-reference-matrices.md` ✓
-- **Game / interactive scoring** → `references/genres/game-music.md` (kept separate from film-tv-scoring; the interactive dimension is large enough to warrant a dedicated file) ✓
-- **Media music (advertising, podcasts, trailers, library, branded content)** → `references/genres/media-and-commercial-music.md` ✓
 - **Algorithmic / AI-assisted composition** → `references/techniques/algorithmic-and-AI-assisted.md` ✓
 - **First release roadmap** → `RELEASE-ROADMAP.md` ✓
 - **Release readiness checklist** → `references/validation/first-release-readiness.md` ✓

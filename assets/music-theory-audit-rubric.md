@@ -39,8 +39,8 @@ Review these most carefully before release.
 | `assets/progressions-catalog.md` | Famous-song examples can be overclaimed |
 | `references/harmony/jazz-harmony.md` | Advanced harmony needs caveats |
 | `references/harmony/modulation.md` | Enharmonic reinterpretation can be misstated |
-| `references/genres/korean-traditional.md` | Specialized terminology requires care |
-| `references/genres/mena-pop.md` | Maqam-adjacent guidance can be oversimplified |
+| `references/genres/salsa.md` | Specialized clave/montuno terminology requires care |
+| `references/genres/samba.md` | Specialized batucada terminology requires care |
 | `references/research/style-reference-and-copyright.md` | Safety/originality guidance needs currentness |
 
 ## Audit checklist for a single file

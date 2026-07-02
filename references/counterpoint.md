@@ -268,6 +268,5 @@ If the user has a melody and wants to add an independent line:
 - Fugue as a structural form → `form/classical-forms.md`
 - Pop arrangement (where counterpoint is sparingly used) → `orchestration/voicing-and-texture.md`, `orchestration/arrangement-density.md`
 - Jazz arrangement → `genres/jazz-styles.md`
-- Film scoring counterpoint → `genres/film-tv-scoring.md`
 - 20th-century post-tonal counterpoint → `techniques/20th-century-techniques.md`
 - Functional context for tonal counterpoint → `harmony/functional-harmony.md`

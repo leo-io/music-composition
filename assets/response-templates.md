@@ -388,7 +388,6 @@ Avoid copying:
 - Reference-track workflows → `../references/research/reference-track-digging.md`
 - User listening context → `../references/research/user-listening-context-and-streaming-services.md`
 - Regional trend evolution → `../references/research/regional-trend-evolution-analysis.md`
-- Minor/hybrid genres → `../references/genres/minor-and-hybrid-genres.md`
 - Trend/reference matrices → `trend-and-reference-matrices.md`
 - Style/copyright guardrails → `../references/research/style-reference-and-copyright.md`
 

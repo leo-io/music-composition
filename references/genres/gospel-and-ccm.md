@@ -236,8 +236,7 @@ Build: unison → 3-part harmony → octave doubles → stop-time hits.
 - Piano/keys idiom → `../instrument-idiom/piano-keyboards.md`
 - Guitar idiom for worship/country gospel → `../instrument-idiom/guitar.md`
 - Functional and chromatic harmony → `../harmony/functional-harmony.md`, `../harmony/chromatic-harmony.md`
-- Jazz-influenced gospel harmony → `../harmony/jazz-harmony.md`
-- Country gospel overlap → `country-americana.md`
-- R&B/gospel overlap → `hip-hop-rnb.md`
+- Jazz-influenced gospel harmony → `../harmony/jazz-harmony.md`, `jazz-styles.md`
+- Soul/R&B gospel overlap → `soul.md`
 - Lyric writing → `../songwriting/lyric-writing.md`
 - Current scene research → `../research/web-music-trend-research.md`, `../research/reference-track-digging.md`

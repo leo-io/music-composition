@@ -2,7 +2,7 @@
 
 This file is about the craft of lyrics — what makes them work, what makes them fail, and how they interact with melody, rhythm, and the song's emotional architecture. It covers prosody, rhyme, imagery, structure, point of view, and the specific demands of lyrics for different genres.
 
-For melody-as-vocal-line, see `topline-craft.md`. For the hook (which is partly lyrical), see `hooks-and-memorability.md`. For phrase structure (which constrains lyric phrasing), see `melody/phrase-structure.md`. For lyric writing in musical theatre context, see `genres/musical-theatre.md`.
+For melody-as-vocal-line, see `topline-craft.md`. For the hook (which is partly lyrical), see `hooks-and-memorability.md`. For phrase structure (which constrains lyric phrasing), see `melody/phrase-structure.md`. For gospel testimony/praise lyric frames, see `genres/gospel-and-ccm.md`.
 
 ## When to consult this file
 
@@ -115,9 +115,7 @@ Sondheim's principle: never sacrifice meaning for rhyme. If you can't find a rhy
 
 ### Modern rhyme conventions
 
-Modern pop and indie often use slant rhyme exclusively. The classical "perfect rhyme = good" rule is loosened. Slant rhyme sounds more conversational and less songy.
-
-Hip-hop has the most elaborate rhyme conventions in popular music — multisyllabic rhymes, internal rhymes, complex schemes. See `genres/hip-hop-rnb.md`.
+Modern pop and soul often use slant rhyme exclusively. The classical "perfect rhyme = good" rule is loosened. Slant rhyme sounds more conversational and less songy.
 
 ## Point of view and address
 
@@ -229,69 +227,29 @@ Saying what something isn't can be more powerful than what it is. "She wasn't cr
 
 ## Genre-specific lyric conventions
 
-### Pop
+### Soul
 
-- Direct, accessible, universal.
-- Strong title hook in chorus.
-- Verse lyrics tell a story or set up the chorus's emotional payoff.
-- Slant rhyme common.
+- Emotional, often romantic or sensual; confessional and vulnerable.
+- Vocal melisma carries some "lyric" via vocal expression, not just the words.
+- Direct address to a romantic partner common. See `genres/soul.md`.
 
-### Country
+### Gospel / CCM
 
-- Story-focused. Specific narrative detail.
-- Strong characters (often with names).
-- Rural or working-class settings common.
-- Concrete, sensory imagery.
-- Title hook at end of chorus phrases.
+- Testimony (before/after transformation), praise (direct address), lament, gratitude, or communal "we" declaration.
+- Congregational songs need simple, immediately repeatable text; performance songs can be more elaborate.
+- Respect doctrinal and community context rather than treating church idiom as decoration. See `genres/gospel-and-ccm.md`.
 
-### R&B
+### House / techno / disco
 
-- Emotional, often romantic or sensual.
-- Vocal melisma carries some "lyric" via vocal expression.
-- Direct address to a romantic partner common.
-- Confessional, vulnerable.
+- Often minimal lyrics; verses and choruses are simpler than in vocal-forward genres.
+- Hooks are often vowel-heavy phrases ("oh oh oh", melodic interjections) or a short chanted title.
+- Disco leans more toward full lyric statements (romantic, celebratory) than house/techno's sparser vocal chops. See `genres/disco.md`, `genres/house-and-techno.md`.
 
-### Hip-hop
+### Samba / salsa
 
-- Highest-density wordplay in popular music.
-- Multisyllabic and internal rhymes.
-- Storytelling, autobiography, social commentary, boasting.
-- Specific cultural and personal references.
-- Verse lyrics dominate; choruses often shorter and simpler.
-
-### Indie / folk
-
-- Conversational tone.
-- Often confessional or observational.
-- Minimal rhyme, slant rhyme common.
-- Specific imagery and detail.
-- Less reliance on commercial title-hook structure.
-
-### Rock
-
-- Wide range from confessional ballad to bombastic anthem.
-- Often uses imagery and metaphor more than direct statement.
-- Can be political, personal, fantasy.
-
-### EDM
-
-- Often minimal lyrics. Verses and choruses are simpler.
-- Hooks are often vowel-heavy phrases ("oh oh oh", melodic interjections).
-- Drop sections are often instrumental or have short vocal samples.
-
-### Musical theatre
-
-- Lyrics serve dramatic function (see `genres/musical-theatre.md`).
-- Specific, character-revealing.
-- Higher tolerance for elaborate rhyme and complexity.
-- Sondheim is the gold standard.
-
-### K-pop / J-pop
-
-- Often mixes languages (Korean/Japanese with English phrases).
-- Vibrant imagery, often abstract.
-- Multiple sections may have different lyrical focuses.
-- Choruses often have catchy English phrases as global hooks.
+- Portuguese and Spanish stress placement is not always obvious from spelling — work from `fundamentals/prosody-and-language.md`.
+- Call-and-response structure (coro-pregón in salsa, refrain/chant in samba) means the fixed chorus line must be short and immediately repeatable.
+- See `genres/samba.md`, `genres/salsa.md`.
 
 ## Common pitfalls when advising
 
@@ -321,13 +279,11 @@ If the user is writing lyrics from scratch:
 
 | Want | Try |
 |------|-----|
-| Pop accessibility | Direct address ("you"), simple verse imagery, repeated chorus title hook |
-| Country narrative | Story with named character, rural setting, sensory specifics |
-| R&B intimacy | First-person, sensual or confessional, simple rhyme |
-| Hip-hop density | Multisyllabic and internal rhyme; specific cultural references; long verses |
-| Indie sincerity | Conversational, slant rhyme, specific imagery, minimal cliché |
-| Musical theatre dramatic | Character-revealing, dramatic function, internal rhyme |
-| EDM hook | Short vowel-heavy phrase, repeated, sometimes wordless |
+| Pop-adjacent accessibility | Direct address ("you"), simple verse imagery, repeated chorus title hook |
+| Soul intimacy | First-person, sensual or confessional, melisma-heavy delivery |
+| Gospel testimony | Before/after transformation narrative, communal "we" declaration |
+| House/techno/disco hook | Short vowel-heavy phrase, repeated, sometimes wordless |
+| Samba/salsa call-and-response | Short fixed chorus/coro line, improvised or narrative verse answer |
 | Anthem | Universal "we" or direct "you", build to title hook |
 | Storytelling ballad | Linear narrative, specific details, named characters, third-person or first-person retrospective |
 | Confessional | First-person, present-tense, vulnerable, specific |
@@ -340,6 +296,4 @@ If the user is writing lyrics from scratch:
 - Phrase structure → `../melody/phrase-structure.md`
 - Pop song forms (sectional structure for lyrics) → `../form/popular-song-forms.md`
 - Genre-specific lyric conventions → various `../genres/*.md` files
-- Musical theatre lyric craft (Sondheim's principles) → `../genres/musical-theatre.md`
-- Hip-hop rhyme techniques → `../genres/hip-hop-rnb.md`
 - Vocal range and singer constraints → `../orchestration/instruments-ranges-character.md`

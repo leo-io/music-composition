@@ -332,9 +332,6 @@ Use caution:
 - User listening context → `research/user-listening-context-and-streaming-services.md`
 - Regional trend evolution → `research/regional-trend-evolution-analysis.md`
 - Reference track digging → `research/reference-track-digging.md`
-- Regional scene starters → `genres/regional-scene-starters.md`
-- Minor and hybrid genres → `genres/minor-and-hybrid-genres.md`
-- Folk/roots/tradition-specific writing → `genres/folk-roots-and-traditions.md`
 - Trend/reference matrices → `../assets/trend-and-reference-matrices.md`
 - Chord-symbol ambiguity and parsing → `../assets/chord-symbol-ambiguity-and-parsing.md`
 - Scale-degree spelling → `../assets/scale-degree-spelling-cheatsheet.md`

@@ -146,7 +146,7 @@ Only leave pedal for section changes or fills.
 
 - Groove and feel → `../rhythm-groove/groove-and-feel.md`
 - Drums/percussion → `drums-percussion.md`
-- Country bass → `../genres/country-americana.md`
-- Metal/punk bass → `../genres/metal-punk-hardcore.md`
-- Gospel bass → `../genres/gospel-and-ccm.md`
+- Gospel bass walks and pickups → `../genres/gospel-and-ccm.md`
+- Salsa tumbao and samba syncopated bass → `../genres/salsa.md`, `../genres/samba.md`
+- Disco/soul melodic bass → `../genres/disco.md`, `../genres/soul.md`
 - Production-aware low end → `../production-aware/arrangement-for-mix.md`

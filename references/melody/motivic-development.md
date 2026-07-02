@@ -251,7 +251,6 @@ If the user wants to write a piece organized around motivic development:
 - Theme-and-variation as a form (different from motivic development) → `techniques/theme-and-variation.md`
 - Sonata form, where motivic development is structural → `form/classical-forms.md`
 - Pop song bridges and pre-choruses (where development happens in pop) → `form/popular-song-forms.md`
-- Leitmotif in film → `genres/film-tv-scoring.md`
 - Jazz solo construction → `genres/jazz-styles.md`, `harmony/jazz-harmony.md`
 - 12-tone and serial transformation operations → `techniques/20th-century-techniques.md`
 - Counterpoint (combining motifs simultaneously) → `counterpoint.md`

@@ -1,6 +1,6 @@
 ---
 name: music-composition
-description: Use this skill whenever the user asks for help with music composition, music theory, songwriting, harmony, melody, counterpoint, arrangement, orchestration, or musical analysis — across classical, jazz, pop, rock, hip-hop, R&B, electronic, film/TV, K-pop/J-pop, folk, or musical theatre. Triggers include explicit theory questions ("what scale fits over Cm7", "explain ii-V-I", "modulate from C to E♭"), craft questions ("write a chord progression for a melancholy bridge", "make this melody more memorable", "voice this chord on piano"), and vague creative problems that map to compositional techniques ("the chorus feels weak", "this transition is awkward", "my song sounds generic"). Use this skill even when the user describes the goal in non-technical terms — translating fuzzy creative problems into concrete compositional moves is exactly what this skill is for. Do NOT use for DAW operation, MIDI file generation, audio engineering, mixing/mastering, sound design, or notation software UI.
+description: Use this skill whenever the user asks for help with music composition, music theory, songwriting, harmony, melody, counterpoint, arrangement, orchestration, or musical analysis — with focused genre coverage across jazz, gospel, soul, disco, house, techno, samba, and salsa. Triggers include explicit theory questions ("what scale fits over Cm7", "explain ii-V-I", "modulate from C to E♭"), craft questions ("write a chord progression for a melancholy bridge", "make this melody more memorable", "voice this chord on piano"), and vague creative problems that map to compositional techniques ("the chorus feels weak", "this transition is awkward", "my song sounds generic"). Use this skill even when the user describes the goal in non-technical terms — translating fuzzy creative problems into concrete compositional moves is exactly what this skill is for. Do NOT use for DAW operation, MIDI file generation, audio engineering, mixing/mastering, sound design, or notation software UI.
 ---
 
 # Music Composition
@@ -49,7 +49,7 @@ references/
 ├── form/                         ← Classical & popular forms, narrative
 ├── orchestration/                ← Instruments, voicing, texture, density, choral writing
 ├── instrument-idiom/             ← Composition-facing playability for piano, guitar, bass, drums, strings, winds, brass, vocals
-├── genres/                       ← Per-genre conventions (incl. Korean traditional, C-pop / SE Asian, Latin, Afrobeats, MENA, South Asian, country, metal, gospel, Brazilian, game, media/commercial)
+├── genres/                       ← Per-genre conventions: jazz, gospel, soul, disco, house/techno, samba, salsa
 ├── songwriting/                  ← Lyrics, hooks, topline
 ├── analysis.md                   ← Roman numeral, form, Schenker, set theory
 ├── techniques/                   ← Theme & variation, 20th C., constraint-based, microtonal, algorithmic / AI-assisted
@@ -87,7 +87,7 @@ assets/
 ## Typical response workflow
 
 1. **Identify the user's actual ask.** Surface goal (e.g., "write a sad chord progression in C") and underlying goal (e.g., "I want emotional weight without sounding cliché"). They're often different.
-2. **Identify the genre frame.** A "sad chord progression" means very different things in chamber music, neo-soul, lo-fi hip-hop, and K-pop ballad. If unstated and ambiguous, ask. If implied, work with it but name the assumption.
+2. **Identify the genre frame.** A "sad chord progression" means very different things in neo-soul, gospel, and a salsa romántica ballad. If unstated and ambiguous, ask. If implied, work with it but name the assumption.
 3. **Read `references/00-navigation.md`** to find the relevant reference files.
 4. **Load the minimal set** of reference files needed.
 5. **Translate theory into concrete options.** Don't dump theory — produce 2–4 actionable suggestions with brief rationale and a clear sample (chord names, notes, rhythm).
@@ -107,33 +107,18 @@ Use these consistently throughout the skill:
 
 ## Genre framing — always required
 
-The same musical question has different answers in different genres. Before applying any technique, identify the genre frame:
+The same musical question has different answers in different genres. This skill's genre coverage is deliberately focused on eight genres. Before applying any technique, identify the genre frame:
 
-- Classical (which period?)
 - Jazz (which sub-style?)
-- Pop / rock / indie
-- Hip-hop / R&B / neo-soul
-- Electronic (which sub-style?)
-- Film / TV (what dramatic context?)
-- Game / interactive media (what platform / interactive system?)
-- Advertising / podcast / branded content / trailer / library music
-- K-pop / J-pop
-- C-pop / Cantopop / T-pop / V-pop / OPM / Indo-pop
-- Latin pop / reggaeton / urbano
-- Brazilian pop / MPB / samba-pop / funk carioca
-- Afrobeats / amapiano
-- South Asian film-pop / raga-derived pop
-- MENA pop / maqam-adjacent fusion
-- Korean traditional (*gugak*) and K-trad fusion
-- Country / Americana / roots
-- Metal / punk / hardcore
 - Gospel / CCM / worship
-- Folk / roots / tradition-specific writing
-- Regional scene starters and local-pop idioms
-- Minor / microgenre / hybrid scenes
-- Musical theatre
+- Soul (Motown, Southern soul, deep soul, neo-soul)
+- Disco
+- House (which sub-style — Chicago, deep, acid, tech house?)
+- Techno (which sub-style — Detroit, Berlin, minimal, industrial?)
+- Samba (which sub-style — samba de gafieira, samba-canção, samba-enredo, pagode?)
+- Salsa (salsa dura, salsa romántica, son montuno?)
 
-If the user hasn't named one and context doesn't make it obvious, ask. Don't default silently — you'll give wrong-feeling advice.
+If the user hasn't named one and context doesn't make it obvious, ask. Don't default silently — you'll give wrong-feeling advice. If the user asks about a genre outside this list, say so honestly and work from general principles rather than fabricating dedicated coverage.
 
 ## Extensibility
 
@@ -149,7 +134,7 @@ This skill is designed to grow. To add new content:
 
 When adding files, keep them under ~600 lines (split if longer), one topic per file, descriptive names. Always update `00-navigation.md` so the agent can find new content.
 
-Recent expansion includes game/interactive scoring, microtonal/xenharmonic systems, choral writing, music for media, Korean traditional / K-trad fusion, C-pop / Southeast Asian pop, prosody, and algorithmic / AI-assisted composition. Recent expansion also includes response templates, diagnostic checklists, trend/reference matrices, musical brainstorming cards, session/decision-log templates, a web-search cheatsheet, style/copyright guardrails, user streaming-service listening context, regional trend-evolution analysis, regional scene starters, minor/microgenre handling, genre idiom files for Latin pop/reggaeton, Afrobeats/amapiano, South Asian film-pop, MENA pop, country/Americana, metal/punk/hardcore, gospel/CCM, and Brazilian pop/funk, plus composition-facing `instrument-idiom/`, `creative-workflows/`, and `validation/` folders, release-readiness docs, Phase C smoke-test result recording, RC1 packaging guidance, known-limitations documentation, answer-calibration workflow guidance, chord-symbol/scale-degree audit assets, and a maintainer-facing source bibliography. Future additions should prioritize prompt-smoke-test runs, deeper regional genre idioms, instrument-family expansions where needed, style-specific reference libraries, and stronger automated validation; the Phase B correctness-prep checklist now lives in `references/validation/phase-b-correctness-pass.md`.
+As of v2.0, genre coverage was deliberately narrowed from ~30 genres to 8 (jazz, gospel, soul, disco, house, techno, samba, salsa) for depth over breadth — see `MAINTENANCE.md` → "Genre scope" for details. Non-genre infrastructure remains broad: microtonal/xenharmonic systems, choral writing, prosody, algorithmic / AI-assisted composition, response templates, diagnostic checklists, trend/reference matrices, musical brainstorming cards, session/decision-log templates, a web-search cheatsheet, style/copyright guardrails, user streaming-service listening context, regional trend-evolution analysis, plus composition-facing `instrument-idiom/`, `creative-workflows/`, and `validation/` folders, release-readiness docs, Phase C smoke-test result recording, RC1 packaging guidance, known-limitations documentation, answer-calibration workflow guidance, chord-symbol/scale-degree audit assets, and a maintainer-facing source bibliography. Future additions should prioritize deeper coverage within the 8 target genres, prompt-smoke-test runs, instrument-family expansions where needed, and stronger automated validation; the Phase B correctness-prep checklist lives in `references/validation/phase-b-correctness-pass.md`.
 
 ## Honesty about gaps
 

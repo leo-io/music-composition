@@ -306,54 +306,7 @@ Outro (4-8 bars)
 
 Shortened to 3-4 minutes for radio.
 
-### Trap / Hip-Hop modern
-
-```
-Intro (4-8 bars)
-Verse 1 (16 bars)
-Hook / Chorus (8 bars)
-Verse 2 (16 bars)
-Hook / Chorus (8 bars)
-Verse 3 (16 bars; sometimes featured artist)
-Hook / Chorus (8 bars)
-Outro (variable)
-```
-
-The 16-bar verse is the standard ("dropping a 16").
-
-### K-pop standard
-
-```
-Intro (4-8 bars)
-Verse 1 (8 bars; often rapped)
-Pre-Chorus (8 bars; melodic)
-Chorus (8-16 bars)
-Post-Chorus / Drop (8 bars)
-Verse 2 (8 bars; rap)
-Pre-Chorus (8 bars)
-Chorus (8-16 bars)
-Post-Chorus (8 bars)
-Bridge (8-16 bars)
-Final Chorus (16-24 bars; often modulated up)
-Outro (4-8 bars)
-```
-
-Total: 3:00-3:30. Highly compressed.
-
-### Country verse-chorus
-
-```
-Intro (instrumental)
-Verse 1 (16 bars)
-Chorus (8-16 bars; title hook at end of phrases)
-Verse 2 (16 bars)
-Chorus (8-16 bars)
-Bridge (8 bars; optional)
-Chorus (8-16 bars; possibly with variation)
-Outro (instrumental, often fading)
-```
-
-### R&B / soul ballad
+### Soul ballad
 
 ```
 Intro
@@ -367,57 +320,32 @@ Bridge (often modulated or with key shift)
 Final Chorus (extended; vocal flourishes; outro tag)
 ```
 
-## Trailer music
+## Multi-part / extended dance form
 
 ```
-Cold open (0:00-0:15): atmospheric pad
-Slow build (0:15-0:30): adding strings, sub bass, accents
-Medium build (0:30-0:45): full orchestra entering
-First peak (0:45-1:00): drop with full orchestra
-Brief breakdown (1:00-1:15): suspended chord or atmospheric
-Final peak (1:15-1:30): massive — full orchestra + choir + max percussion
-Cool-down (1:30-end, optional)
+Part 1: atmospheric intro
+Part 2: driving passage
+Part 3: contemplative/breakdown slow section
+Part 4: build to climax
+Part 5: release / return
 ```
 
-Total: 60-120 seconds.
-
-## Film cue (basic)
-
-```
-Statement (0-30s): theme introduced
-Development (30s-1:00): theme transformed, intensifying
-Climax (1:00-1:30): full orchestra, theme peaked
-Resolution (1:30-2:00): release, possible callback to theme
-```
-
-## Multi-part / progressive
-
-```
-Part 1 (Movement 1): atmospheric intro
-Part 2 (Movement 2): driving passage
-Part 3 (Movement 3): contemplative slow section
-Part 4 (Movement 4): build to climax
-Part 5 (Movement 5): release / return
-```
-
-Used in prog rock, progressive metal, longer EDM, post-rock.
+Used in longer house/techno tracks and extended club mixes.
 
 ## Quick decision matrix
 
 | Want | Use |
 |------|-----|
-| Modern pop hit | Verse-pre-chorus-chorus(-postchorus) format |
+| Modern pop-adjacent hit (soul/disco crossover) | Verse-pre-chorus-chorus(-postchorus) format |
 | Classical homage | Sonata form, ternary, or theme-and-variations |
 | Standalone instrumental | Through-composed or ABA |
 | Jazz standard | AABA in 32 bars, II-V-I-driven |
 | Blues | 12-bar blues |
-| Singer-songwriter / folk | Strophic or simple verse-chorus |
-| Hip-hop track | 16-bar verses with 8-bar choruses |
-| EDM club track | 5-7 min with build-drop-breakdown structure |
-| EDM radio edit | 3-4 min compressed version |
-| K-pop / J-pop | Multi-section: verse-prechorus-chorus-postchorus |
-| Trailer music | 60-120 second arc with build-peak-build-bigger peak |
-| Film cue | Match form to scene length and dramatic shape |
+| House/techno club track | 5-7 min with build-drop-breakdown structure |
+| House/techno radio edit | 3-4 min compressed version |
+| Soul ballad | Verse-prechorus-chorus with melismatic vocal, extended final chorus |
+| Salsa | Verse → coro-pregón exchange → mambo/moña break → coro-pregón return (see `../references/genres/salsa.md`) |
+| Samba | Intro groove → verse → chantable refrain → percussion break → refrain out (see `../references/genres/samba.md`) |
 | Concept album track | Through-composed or extended form with multiple sections |
 
 ## Cross-references

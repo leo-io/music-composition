@@ -70,6 +70,5 @@ Use when combining two or more genre ingredients.
 - Regional trend evolution → `../references/research/regional-trend-evolution-analysis.md`
 - Web music trend research → `../references/research/web-music-trend-research.md`
 - Reference-track digging → `../references/research/reference-track-digging.md`
-- Minor and hybrid genres → `../references/genres/minor-and-hybrid-genres.md`
 - Response templates → `response-templates.md`
 - Diagnostic checklists → `diagnostic-checklists.md`

@@ -255,5 +255,5 @@ If the user wants to layer different meters:
 - Groove and feel within odd meters → `groove-and-feel.md`
 - Phrase structure (asymmetric phrases at the bar level) → `melody/phrase-structure.md`
 - 20th-century rhythmic innovations → `techniques/20th-century-techniques.md`
-- Genre-specific use of odd meters → `genres/jazz-styles.md` (fusion), `genres/classical-periods.md` (Stravinsky, Bartók), `genres/folk-roots-and-traditions.md` (Balkan, Indian, African)
-- Prog rock / math rock conventions → `genres/pop-rock.md`
+- Genre-specific use of odd meters → `genres/jazz-styles.md` (fusion)
+- Clave and interlocking-percussion polyrhythm → `genres/samba.md`, `genres/salsa.md`

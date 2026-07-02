@@ -128,5 +128,4 @@ Use repeated rhythmic cell + one fall at phrase end.
 - Brass contrast → `brass.md`
 - Voicing and texture → `../orchestration/voicing-and-texture.md`
 - Jazz styles → `../genres/jazz-styles.md`
-- Film/TV scoring → `../genres/film-tv-scoring.md`
 - Notation and articulation → `../fundamentals/notation-and-conventions.md`

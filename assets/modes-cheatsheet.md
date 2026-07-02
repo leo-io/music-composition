@@ -227,5 +227,5 @@ This ordering corresponds to the modes' positions on the cycle of fifths — Lyd
 - Pitch system, intervals, scale construction → `fundamentals/pitch-intervals-scales.md`
 - Detailed scale formulas → `intervals-and-scale-formulas.md`
 - Jazz chord-scale relationships → `harmony/jazz-harmony.md`
-- Modal music in different traditions → `genres/folk-roots-and-traditions.md`
-- 20th-century modal use → `genres/classical-periods.md` (Impressionism), `techniques/20th-century-techniques.md`
+- 20th-century modal use → `techniques/20th-century-techniques.md`
+- Modal jazz → `genres/jazz-styles.md`

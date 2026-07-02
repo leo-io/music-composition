@@ -173,6 +173,7 @@ Kick supports 1 and 3 or root/fifth bass motion.
 - Groove and feel → `../rhythm-groove/groove-and-feel.md`
 - Rhythmic devices → `../rhythm-groove/rhythmic-devices.md`
 - Bass relationship → `bass.md`
-- Metal/punk/hardcore drums → `../genres/metal-punk-hardcore.md`
-- Brazilian pop/funk percussion → `../genres/brazilian-pop-and-funk.md`
+- Samba batucada percussion → `../genres/samba.md`
+- Salsa clave-locked percussion → `../genres/salsa.md`
+- House/techno drum machine programming → `../genres/house-and-techno.md`
 - Arrangement density → `../orchestration/arrangement-density.md`

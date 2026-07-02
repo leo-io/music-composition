@@ -120,4 +120,4 @@ Move mostly stepwise; let strings carry motion if needed.
 - Voicing and texture → `../orchestration/voicing-and-texture.md`
 - Jazz styles → `../genres/jazz-styles.md`
 - Gospel and CCM → `../genres/gospel-and-ccm.md`
-- Film/TV scoring → `../genres/film-tv-scoring.md`
+- Soul and salsa horn-section writing → `../genres/soul.md`, `../genres/salsa.md`

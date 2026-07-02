@@ -291,9 +291,8 @@ If the user is starting a piece using a constraint:
 - Algorithmic / AI-assisted composition (algorithmic systems are constraint sets) → `algorithmic-and-AI-assisted.md`
 - Microtonal pitch systems as compositional constraint → `microtonal.md`
 - Theme-and-variation as a kind of constraint → `theme-and-variation.md`
-- Ostinato in jazz (vamps) and pop (loops) → `../harmony/jazz-harmony.md`, `../genres/pop-rock.md`
+- Ostinato in jazz (vamps), house/techno loops, and gospel vamps → `../harmony/jazz-harmony.md`, `../genres/house-and-techno.md`, `../genres/gospel-and-ccm.md`
 - Modal composition → `../harmony/modal-harmony.md`
 - Counterpoint as constraint-based composition → `../counterpoint.md`
 - Form as constraint → `../form/classical-forms.md`, `../form/popular-song-forms.md`
-- Process music in 20th-century context → `../genres/classical-periods.md`
 - Production-side constraints (DAW, instrumentation) → `../production-aware/arrangement-for-mix.md`

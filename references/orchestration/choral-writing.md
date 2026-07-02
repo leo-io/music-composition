@@ -4,7 +4,7 @@ This file covers writing for choir — the SATB (and adjacent) tradition of unac
 
 This file complements `voicing-and-texture.md` (general voicing principles), `instruments-ranges-character.md` (where solo voice ranges live), `../counterpoint.md` (much choral writing is contrapuntal), and `../harmony/voice-leading.md` (the voice leading conventions choral writing is built on).
 
-For solo vocal writing in pop / R&B / jazz, see `../songwriting/topline-craft.md`. For musical theatre choral conventions, see `../genres/musical-theatre.md`. For lyric prosody (which choral writing intensifies), see `../fundamentals/prosody-and-language.md`.
+For solo vocal writing in pop / R&B / jazz, see `../songwriting/topline-craft.md`. For gospel choir conventions, see `../genres/gospel-and-ccm.md`. For lyric prosody (which choral writing intensifies), see `../fundamentals/prosody-and-language.md`.
 
 ## When to consult this file
 
@@ -245,9 +245,6 @@ Praise band-driven, popular harmony, often led by a single vocalist with backup.
 - Voice leading rules and conventions → `../harmony/voice-leading.md`
 - Counterpoint (foundational for polyphonic choral writing) → `../counterpoint.md`
 - Prosody, vowel choice for sustained notes, language constraints → `../fundamentals/prosody-and-language.md`
-- Sacred and secular choral traditions by period → `../genres/classical-periods.md`
-- Musical theatre choral conventions → `../genres/musical-theatre.md`
+- Gospel choir arrangement and vamp writing → `../genres/gospel-and-ccm.md`
 - Chord construction (for harmonic vocabulary) → `../harmony/chord-construction.md`
 - Modal harmony (for sacred / Renaissance / minimalist contexts) → `../harmony/modal-harmony.md`
-- Folk and world choral traditions (Eastern European, African, Indonesian, etc.) → `../genres/folk-roots-and-traditions.md`
-- Korean traditional vocal traditions (*pansori*, *minyo*) → `../genres/korean-traditional.md`

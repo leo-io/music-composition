@@ -2,7 +2,7 @@
 
 This file covers the major compositional techniques developed in the 20th century that depart from common-practice tonality: atonality and free atonal writing, 12-tone (serial) composition, total serialism, set theory, minimalism and process music, spectralism, aleatoricism, electronic and tape composition, microtonality, and the legacy of these techniques in contemporary practice.
 
-For 20th-century classical context, see `genres/classical-periods.md`. For form innovations, see `form/classical-forms.md`. For rhythmic innovations (irregular meter, polyrhythm), see `rhythm-groove/odd-meters-polyrhythm.md`. For pitch systems beyond major/minor, see `fundamentals/pitch-intervals-scales.md` and `harmony/modal-harmony.md`.
+For form innovations, see `form/classical-forms.md`. For rhythmic innovations (irregular meter, polyrhythm), see `rhythm-groove/odd-meters-polyrhythm.md`. For pitch systems beyond major/minor, see `fundamentals/pitch-intervals-scales.md` and `harmony/modal-harmony.md`.
 
 ## When to consult this file
 
@@ -285,7 +285,6 @@ Stockhausen and others used scores where rhythmic events occur within time brack
 
 ## Cross-references
 
-- 20th-century classical context → `../genres/classical-periods.md`
 - Free atonality and modal alternatives to tonality → `../harmony/modal-harmony.md`
 - Pitch systems beyond 12-TET → `../fundamentals/pitch-intervals-scales.md`, `microtonal.md`
 - Rhythmic innovations of the period (irregular meter, polyrhythm) → `../rhythm-groove/odd-meters-polyrhythm.md`
@@ -294,4 +293,3 @@ Stockhausen and others used scores where rhythmic events occur within time brack
 - Constraint-based composition → `constraint-based-composition.md`
 - Algorithmic and AI-assisted composition (computer-era extension of 20th-century rule-based methods) → `algorithmic-and-AI-assisted.md`
 - Theme and variation in 20th-century use → `theme-and-variation.md`
-- Modern uses in film, game, and media scoring → `../genres/film-tv-scoring.md`, `../genres/game-music.md`

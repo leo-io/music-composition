@@ -173,4 +173,4 @@ Avoid: long high melisma or unpredictable syncopation.
 - Topline craft → `../songwriting/topline-craft.md`
 - Hooks and memorability → `../songwriting/hooks-and-memorability.md`
 - Gospel and CCM vocals → `../genres/gospel-and-ccm.md`
-- Metal/punk/hardcore vocals → `../genres/metal-punk-hardcore.md`
+- Soul melismatic vocal phrasing → `../genres/soul.md`

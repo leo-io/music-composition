@@ -4,7 +4,7 @@ This file covers composing with pitch systems outside of 12-tone equal temperame
 
 These traditions are not new — most of the world's music is microtonal in some sense, and Western art music used unequal temperaments for most of its history. The "xenharmonic" framing is a modern composer's perspective that treats 12-TET as one option among many, not as a default.
 
-This file complements `../fundamentals/pitch-intervals-scales.md` (basic pitch and scale theory) and `../harmony/modal-harmony.md` (modal systems, some of which require microtonal pitch). For Korean traditional ornamentation that includes microtonal inflections, see `../genres/korean-traditional.md`. For non-Western pitch systems generally, see `../genres/folk-roots-and-traditions.md`.
+This file complements `../fundamentals/pitch-intervals-scales.md` (basic pitch and scale theory) and `../harmony/modal-harmony.md` (modal systems, some of which require microtonal pitch).
 
 ## When to consult this file
 
@@ -213,15 +213,12 @@ For specialists (microtonal new music ensembles, Indian classical performers, Ar
 | Indonesian gamelan-adjacent writing | Pelog or slendro tuning (find a specific gamelan's tuning); use specific gamelan instruments |
 | Equal-temperament alternative to 12-TET | 19-EDO or 31-EDO for better just approximations; 17-EDO for Pythagorean-like sound |
 | Microtonal slides and bends without committing to a system | Continuous pitch on strings, voice, fretless bass, slide instruments; notate with glissando + cent targets |
-| Korean traditional-adjacent ornamentation | Stay in 12-TET pitch frame but add *sigimsae*-style microtonal pitch inflections; reference `../genres/korean-traditional.md` |
 | Demo / prototype microtonal idea | Retuned digital instrument (any DAW with microtonal support); iterate before committing to a notational and performer plan |
 
 ## Cross-references
 
 - Pitch system fundamentals (12-TET, intervals, octave equivalence) → `../fundamentals/pitch-intervals-scales.md`
 - Modal harmony (the modal frame applies to many microtonal traditions) → `../harmony/modal-harmony.md`
-- Korean traditional music with *sigimsae* microtonal inflections → `../genres/korean-traditional.md`
-- Folk, roots, and tradition-specific music (where microtonality is common) → `../genres/folk-roots-and-traditions.md`
 - 20th-century compositional techniques (where microtonality intersects with avant-garde) → `20th-century-techniques.md`
 - Constraint-based composition (microtonality often is the constraint) → `constraint-based-composition.md`
 - Notation generally (microtonal accidentals are an extension) → `../fundamentals/notation-and-conventions.md`

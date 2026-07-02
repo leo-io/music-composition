@@ -246,5 +246,4 @@ Minor with raised 6 and 7. Often used in jazz over minor-major 7 chords. Each of
 - Modal mixture (borrowing across modes within functional logic) → `chromatic-harmony.md`
 - Modal cadences → `assets/cadence-reference.md`
 - Modal jazz in genre context → `genres/jazz-styles.md`
-- Modal usage in film → `genres/film-tv-scoring.md`
 - Modal melodies (which scale degrees to feature in lines) → `melody/melodic-construction.md`

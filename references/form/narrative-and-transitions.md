@@ -338,4 +338,4 @@ Beethoven's 5th and 9th end with overwhelming finales that recapitulate the work
 - Phrase rhythm and pacing within sections → `melody/phrase-structure.md`
 - Production-side energy decisions → `production-aware/energy-and-dynamics.md`
 - Arrangement density across sections → `orchestration/arrangement-density.md`
-- Genre-specific narrative conventions → `genres/film-tv-scoring.md`, `genres/electronic-edm.md`, `genres/kpop-jpop.md`, `genres/musical-theatre.md`
+- Genre-specific narrative conventions → `genres/house-and-techno.md` (build/drop/breakdown arcs), `genres/*.md`

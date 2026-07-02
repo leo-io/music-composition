@@ -93,39 +93,23 @@ Use a matrix to prevent shallow imitation:
 
 ## How to dig by style
 
-### Pop / K-pop / J-pop / C-pop
+### Soul / gospel
 
 Look for:
 
-- hook placement and section contrast
-- pre-chorus lift strategy
-- chorus density and group-vocal treatment
-- dance-break or post-chorus role
-- language-specific prosody and syllable density
+- melisma and call-and-response phrasing
+- horn-section hit and answer patterns
+- backbeat and groove restraint under vocal freedom
+- congregational vs. performance vocal treatment
 - current chart/platform context
 
 Pair with:
-- `../genres/kpop-jpop.md`
-- `../genres/cpop-and-southeast-asian-pop.md`
-- `../fundamentals/prosody-and-language.md`
+- `../genres/soul.md`
+- `../genres/gospel-and-ccm.md`
+- `../rhythm-groove/groove-and-feel.md`
 - `web-music-trend-research.md`
 
-### Hip-hop / R&B / neo-soul
-
-Look for:
-
-- drum pocket and swing/microtiming feel
-- bass/sub relationship
-- sample/chop logic or interpolation risk
-- harmonic color: minor 9, maj9, sus, planing, gospel moves
-- vocal/rap flow density and rhyme placement
-
-Pair with:
-- `../genres/hip-hop-rnb.md`
-- `../rhythm-groove/groove-and-feel.md`
-- `../harmony/jazz-harmony.md`
-
-### EDM / electronic
+### House / techno / disco
 
 Look for:
 
@@ -133,41 +117,27 @@ Look for:
 - build/drop/breakdown timing
 - kick/bass relation as composition, not just mixing
 - hook type: vocal chop, lead motif, bass riff, texture
-- subgenre tempo and drum pattern
+- subgenre tempo and drum machine pattern
 
 Pair with:
-- `../genres/electronic-edm.md`
+- `../genres/house-and-techno.md`
+- `../genres/disco.md`
 - `../production-aware/energy-and-dynamics.md`
 - `../form/popular-song-forms.md`
 
-### Film / game / media
+### Samba / salsa
 
 Look for:
 
-- dramatic function, not just genre
-- theme transformability
-- loopability / editability
-- density under dialogue or gameplay
-- stinger and transition language
-
-Pair with:
-- `../genres/film-tv-scoring.md`
-- `../genres/game-music.md`
-- `../genres/media-and-commercial-music.md`
-
-### Traditional / regional fusion
-
-Look for:
-
-- the actual tradition being referenced
-- rhythmic cycle, mode, ornament, language, and instrument idiom
-- whether the source is concert, ritual, pop-fusion, film-score, or sample-pack mediated
+- clave direction and interlocking percussion parts
+- coro-pregón call-and-response structure
+- horn/piano montuno figures
+- the actual sub-tradition being referenced (samba-enredo vs. pagode; salsa dura vs. romántica)
 - what requires a practitioner rather than a text description
 
 Pair with:
-- `../genres/korean-traditional.md`
-- `../genres/folk-roots-and-traditions.md`
-- `../techniques/microtonal.md`
+- `../genres/samba.md`
+- `../genres/salsa.md`
 - `../fundamentals/prosody-and-language.md`
 
 ## Turning references into original composition prompts

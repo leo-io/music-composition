@@ -157,15 +157,10 @@ See `motivic-development.md` for systematic development of motifs across a piece
 
 ## Genre-specific notes (high level — see genre files for depth)
 
-- **Classical period melodies** are often clear-arched, balanced phrases with cadential closure. Mostly stepwise; leaps usually filled in.
-- **Romantic melodies** are wider in range, more chromatic, more emotionally extreme. Wagner, Tchaikovsky.
 - **Bebop melody** is leap-driven, chord-tone-heavy, fast, and rhythmically irregular. Outlines harmony aggressively. Charlie Parker.
-- **Pop / rock melodies** are usually narrow-range, repetition-heavy, and rhythmic. Verse melodies often live within a 5th; choruses open up.
-- **Hip-hop / R&B vocal melodies** have heavy rhythmic syncopation and often use blue notes (♭3, ♭5, ♭7 in major). Melisma is common in R&B.
-- **EDM "melodies"** are often short, repetitive synth motifs whose interest is timbral and rhythmic, not melodic in the classical sense.
-- **K-pop melodies** often combine multiple distinct hooks within a single song — each section has its own memorable line. The "post-chorus" or "drop chorus" introduces a third melodic identity.
-- **Film/TV melody** ranges from full-blown themes (Williams, Goldsmith, Zimmer) to fragmentary motivic gestures. Theme writing is a specific discipline — see `genres/film-tv-scoring.md`.
-- **Folk melodies** prioritize singability — narrow range, mostly stepwise, predictable phrase lengths.
+- **Soul/gospel vocal melodies** have heavy melisma, blue notes (♭3, ♭5, ♭7 in major), and call-and-response phrasing — see `genres/soul.md`, `genres/gospel-and-ccm.md`.
+- **House/techno "melodies"** are often short, repetitive synth motifs whose interest is timbral and rhythmic, not melodic in the classical sense — see `genres/house-and-techno.md`.
+- **Samba and salsa melodies** sit rhythmically against a syncopated groove, often starting or landing off-beat — see `genres/samba.md`, `genres/salsa.md`.
 
 ## Common pitfalls when advising
 

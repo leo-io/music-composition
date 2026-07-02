@@ -245,4 +245,4 @@ Don't reveal all your tricks early. The audacious variations (modal, contrapunta
 - 20th-century process-based variation → `20th-century-techniques.md`
 - Counterpoint (for fugal / canonic variations) → `counterpoint.md`
 - Jazz improvisation as variation → `genres/jazz-styles.md`, `harmony/jazz-harmony.md`
-- Folk variation traditions → `genres/folk-roots-and-traditions.md`
+- Salsa mambo/moña riff intensification as variation → `genres/salsa.md`
